@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Recipe catalogue | ExactaPrep{% endblock %}
+
+{% block content %}
+  <h1>Recipe catalogue</h1>
+  <p>Great recipes. Exact portions.</p>
+  {% for recipe in recipes %}
+    <article>
+      <h2>{{ recipe.title }}</h2>
+      <p>{{ recipe.description }}</p>
+    </article>
+  {% endfor %}
+{% endblock %}
