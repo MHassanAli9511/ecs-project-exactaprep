@@ -1,0 +1,380 @@
+{
+  "chicken-shawarma-rice-bowls": {
+    "path": "images/recipes/chicken-shawarma-rice-bowls.webp",
+    "alt": "Sliced shawarma chicken over rice with cucumber, tomato, parsley and a tahini drizzle.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "lemon-and-herb-chickpea-salad": {
+    "path": "images/recipes/lemon-and-herb-chickpea-salad.webp",
+    "alt": "Chickpeas, diced cucumber, halved cherry tomatoes, red onion and parsley in a dark bowl.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "cajun-chicken-pasta": {
+    "path": "images/recipes/cajun-chicken-pasta.webp",
+    "alt": "Sliced Cajun chicken over creamy penne with red and yellow peppers.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "classic-fudge-brownies": {
+    "path": "images/recipes/classic-fudge-brownies.webp",
+    "alt": "Three chocolate brownies with crackly tops and fudgy centres on a charcoal plate.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "mujaddara-with-caramelised-onions": {
+    "path": "images/recipes/mujaddara-with-caramelised-onions.webp",
+    "alt": "Brown lentils and basmati rice under deeply caramelised sliced onions.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "baked-falafel-with-tahini": {
+    "path": "images/recipes/baked-falafel-with-tahini.webp",
+    "alt": "Baked chickpea falafel with a crisp brown crust and green herb interior, served with tahini.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "shakshuka": {
+    "path": "images/recipes/shakshuka.webp",
+    "alt": "Poached eggs in a chunky red tomato and red pepper sauce in a dark skillet.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "date-and-tahini-cookies": {
+    "path": "images/recipes/date-and-tahini-cookies.webp",
+    "alt": "Round golden tahini cookies studded with chopped dates.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "chana-masala": {
+    "path": "images/recipes/chana-masala.webp",
+    "alt": "Chickpeas in a thick tomato and spice gravy with fresh coriander.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "chicken-tikka-rice-bowls": {
+    "path": "images/recipes/chicken-tikka-rice-bowls.webp",
+    "alt": "Charred chicken tikka cubes with basmati rice, diced cucumber and coriander.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "masoor-dal": {
+    "path": "images/recipes/masoor-dal.webp",
+    "alt": "Golden orange red lentil dal topped with a little cumin and coriander.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "vegetable-poha": {
+    "path": "images/recipes/vegetable-poha.webp",
+    "alt": "Yellow turmeric flattened rice with peas, carrot and roasted peanuts.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "aloo-gobi": {
+    "path": "images/recipes/aloo-gobi.webp",
+    "alt": "Turmeric roasted potato cubes and cauliflower florets with coriander.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "cardamom-rice-kheer": {
+    "path": "images/recipes/cardamom-rice-kheer.webp",
+    "alt": "Creamy white cardamom rice pudding with chopped pistachios.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "ginger-and-sesame-tofu-rice-bowls": {
+    "path": "images/recipes/ginger-and-sesame-tofu-rice-bowls.webp",
+    "alt": "Crisp golden tofu cubes and sesame seeds over steamed rice with spring onions.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "thai-basil-chicken": {
+    "path": "images/recipes/thai-basil-chicken.webp",
+    "alt": "Minced chicken stir fry with glossy basil leaves and sliced red chilli next to jasmine rice.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "lemongrass-chicken-and-rice-noodle-bowls": {
+    "path": "images/recipes/lemongrass-chicken-and-rice-noodle-bowls.webp",
+    "alt": "Sliced seared lemongrass chicken over fine rice noodles with cucumber, carrot and mint.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "indonesian-gado-gado": {
+    "path": "images/recipes/indonesian-gado-gado.webp",
+    "alt": "Tofu, quartered eggs, green beans, boiled potato and cucumber with peanut dressing.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "filipino-chicken-adobo": {
+    "path": "images/recipes/filipino-chicken-adobo.webp",
+    "alt": "Glossy dark soy-vinegar braised chicken thighs, bay leaves and white rice.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "mango-sticky-rice": {
+    "path": "images/recipes/mango-sticky-rice.webp",
+    "alt": "Sliced ripe golden mango with sticky white rice and coconut cream.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "moroccan-chicken-and-preserved-lemon-tagine": {
+    "path": "images/recipes/moroccan-chicken-and-preserved-lemon-tagine.webp",
+    "alt": "Tender chicken thighs braised with green olives and preserved lemon strips.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "tunisian-lablabi": {
+    "path": "images/recipes/tunisian-lablabi.webp",
+    "alt": "Tunisian chickpea broth over torn bread with harissa and a halved cooked egg.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "moroccan-lentil-and-tomato-soup": {
+    "path": "images/recipes/moroccan-lentil-and-tomato-soup.webp",
+    "alt": "Rust-red Moroccan soup with brown lentils, tomato and coriander.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "algerian-chicken-and-vegetable-couscous": {
+    "path": "images/recipes/algerian-chicken-and-vegetable-couscous.webp",
+    "alt": "Fluffy couscous with chicken and chunks of carrot, courgette and turnip.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "moroccan-carrot-and-cumin-salad": {
+    "path": "images/recipes/moroccan-carrot-and-cumin-salad.webp",
+    "alt": "Cooked sliced carrots dressed with cumin, lemon and chopped parsley.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "moroccan-orange-and-cinnamon-salad": {
+    "path": "images/recipes/moroccan-orange-and-cinnamon-salad.webp",
+    "alt": "Thin peeled orange rounds arranged on a dark plate with a light cinnamon dusting.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "greek-lemon-chicken-and-potatoes": {
+    "path": "images/recipes/greek-lemon-chicken-and-potatoes.webp",
+    "alt": "Roast chicken thighs and golden potato wedges with lemon and oregano.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "greek-baked-giant-beans": {
+    "path": "images/recipes/greek-baked-giant-beans.webp",
+    "alt": "Greek gigantes butter beans baked in a rich tomato and herb sauce.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "spanish-tortilla": {
+    "path": "images/recipes/spanish-tortilla.webp",
+    "alt": "Thick Spanish egg potato omelette with a cut wedge revealing potato slices.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "greek-spinach-and-feta-pie": {
+    "path": "images/recipes/greek-spinach-and-feta-pie.webp",
+    "alt": "Cut squares of crisp golden filo spanakopita with spinach and feta filling.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "spanish-chickpeas-with-spinach": {
+    "path": "images/recipes/spanish-chickpeas-with-spinach.webp",
+    "alt": "Spanish chickpeas and wilted spinach in a smoky paprika sauce.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "greek-yoghurt-with-honey-and-walnuts": {
+    "path": "images/recipes/greek-yoghurt-with-honey-and-walnuts.webp",
+    "alt": "Thick white Greek yoghurt with honey drizzle and walnut pieces.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "beef-burrito-bowls": {
+    "path": "images/recipes/beef-burrito-bowls.webp",
+    "alt": "Spiced ground beef, rice, black beans, sweetcorn and salsa in a bowl.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "mexican-black-bean-and-sweet-potato-tacos": {
+    "path": "images/recipes/mexican-black-bean-and-sweet-potato-tacos.webp",
+    "alt": "Soft corn tortillas with roasted sweet potato cubes, black beans, cabbage and lime.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "peruvian-green-chicken-and-rice": {
+    "path": "images/recipes/peruvian-green-chicken-and-rice.webp",
+    "alt": "Peruvian arroz con pollo with chicken thighs, verdant coriander rice, peas and carrots.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "colombian-arepas-with-scrambled-eggs": {
+    "path": "images/recipes/colombian-arepas-with-scrambled-eggs.webp",
+    "alt": "Griddled golden corn arepas with soft scrambled eggs, tomato and spring onion.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "cuban-black-beans-and-rice": {
+    "path": "images/recipes/cuban-black-beans-and-rice.webp",
+    "alt": "Deep black Cuban stewed beans beside steamed white rice.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "mexican-cinnamon-arroz-con-leche": {
+    "path": "images/recipes/mexican-cinnamon-arroz-con-leche.webp",
+    "alt": "Creamy Mexican rice pudding lightly dusted with cinnamon.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "pasta-e-ceci": {
+    "path": "images/recipes/pasta-e-ceci.webp",
+    "alt": "Short pasta and chickpeas in a rustic tomato broth with rosemary.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "tomato-and-basil-risotto": {
+    "path": "images/recipes/tomato-and-basil-risotto.webp",
+    "alt": "Creamy red tomato risotto with a few fresh basil leaves.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "baked-chicken-meatballs-with-tomato-sauce": {
+    "path": "images/recipes/baked-chicken-meatballs-with-tomato-sauce.webp",
+    "alt": "Browned chicken meatballs nestled in a red tomato and basil sauce.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "ribollita": {
+    "path": "images/recipes/ribollita.webp",
+    "alt": "Rustic Tuscan bean, kale and bread soup with carrots.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "spinach-and-ricotta-stuffed-shells": {
+    "path": "images/recipes/spinach-and-ricotta-stuffed-shells.webp",
+    "alt": "Jumbo pasta shells filled with spinach and ricotta, baked in tomato sauce.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "lemon-ricotta-cake": {
+    "path": "images/recipes/lemon-ricotta-cake.webp",
+    "alt": "Slice of moist pale yellow lemon ricotta cake with thin golden crust.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "beef-cottage-pie": {
+    "path": "images/recipes/beef-cottage-pie.webp",
+    "alt": "Portion of British minced beef and vegetable cottage pie with ridged golden mashed potato topping.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "red-lentil-and-vegetable-soup": {
+    "path": "images/recipes/red-lentil-and-vegetable-soup.webp",
+    "alt": "Orange red lentil soup with carrot, leek and celery pieces.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "baked-beans-on-toast": {
+    "path": "images/recipes/baked-beans-on-toast.webp",
+    "alt": "Tomato sauced British baked beans spooned over thick toasted bread.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "mushroom-and-leek-pie": {
+    "path": "images/recipes/mushroom-and-leek-pie.webp",
+    "alt": "Golden topped savoury pie with a cut serving showing creamy mushrooms and leeks.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "berry-and-oat-porridge": {
+    "path": "images/recipes/berry-and-oat-porridge.webp",
+    "alt": "Creamy oat porridge topped with blueberries and raspberries.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "apple-and-blackberry-crumble": {
+    "path": "images/recipes/apple-and-blackberry-crumble.webp",
+    "alt": "Oat crumble with baked apples and dark purple blackberries visible underneath.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "turkey-and-black-bean-chilli": {
+    "path": "images/recipes/turkey-and-black-bean-chilli.webp",
+    "alt": "Thick tomato chilli with browned minced turkey and black beans.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "smoky-bbq-chicken-and-sweet-potato-bowls": {
+    "path": "images/recipes/smoky-bbq-chicken-and-sweet-potato-bowls.webp",
+    "alt": "Smoky glazed chicken breast slices, roasted sweet potato cubes and cabbage slaw.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "blueberry-oat-pancakes": {
+    "path": "images/recipes/blueberry-oat-pancakes.webp",
+    "alt": "Short stack of golden oat pancakes with pockets of blueberries and loose blueberries.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  },
+  "black-bean-burgers": {
+    "path": "images/recipes/black-bean-burgers.webp",
+    "alt": "Black bean patty in a toasted burger bun with lettuce and sliced tomato.",
+    "origin": "AI-generated for ExactaPrep",
+    "generator": "OpenAI built-in image generation tool",
+    "generated_on": "2026-12-06"
+  }
+}

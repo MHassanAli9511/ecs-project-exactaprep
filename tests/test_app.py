@@ -1,7 +1,7 @@
 from app import create_app
 
 
-def test_catalogue_renders_sample_recipes_from_another_directory(tmp_path, monkeypatch):
+def test_catalogue_renders_recipes_from_another_directory(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     client = create_app().test_client()
 
@@ -11,7 +11,7 @@ def test_catalogue_renders_sample_recipes_from_another_directory(tmp_path, monke
     assert response.mimetype == "text/html"
     html = response.get_data(as_text=True)
     assert "<h2>Lemon and Herb Chickpea Salad</h2>" in html
-    assert "<h2>Ginger and Sesame Tofu Rice Bowl</h2>" in html
+    assert "<h2>Ginger and Sesame Tofu Rice Bowls</h2>" in html
 
 
 def test_health_returns_exact_json_response():

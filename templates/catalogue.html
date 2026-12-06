@@ -8,6 +8,9 @@
   {% for recipe in recipes %}
     <article>
       <h2>{{ recipe.title }}</h2>
+      <img src="{{ url_for('static', filename=recipe.image.path) }}"
+           alt="{{ recipe.image.alt }}" width="400" height="300"
+           style="max-width: 100%; height: auto" loading="lazy" decoding="async">
       <p>{{ recipe.description }}</p>
     </article>
   {% endfor %}

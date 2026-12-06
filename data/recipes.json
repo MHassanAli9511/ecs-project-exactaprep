@@ -1,10 +1,5579 @@
 [
   {
-    "title": "Lemon and Herb Chickpea Salad",
-    "description": "Chickpeas tossed with cucumber, parsley and a lemon dressing."
+    "slug": "chicken-shawarma-rice-bowls",
+    "title": "Chicken Shawarma Rice Bowls",
+    "description": "Spiced chicken, fluffy rice and a crisp cucumber and tomato salad.",
+    "cuisine": "Middle Eastern",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless chicken thighs",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "basmati rice",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cucumber",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tomatoes",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tahini",
+        "quantity": {
+          "numerator": 40,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground coriander",
+        "quantity": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "parsley",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Toss the chicken with oil, cumin, paprika, coriander and half the lemon juice. Roast in a single layer at 220°C (200°C fan) until cooked through, about 20–25 minutes.",
+      "Cook the rice according to the packet. Dice the cucumber and tomatoes and chop the parsley.",
+      "Whisk the tahini with the remaining lemon juice and enough water to drizzle. Slice the chicken and divide the rice, salad and chicken among bowls. Finish with tahini and parsley."
+    ],
+    "image": {
+      "path": "images/recipes/chicken-shawarma-rice-bowls.webp",
+      "alt": "Sliced shawarma chicken over rice with cucumber, tomato, parsley and a tahini drizzle."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Use a second tray if the chicken would overlap.",
+    "meal_prep_notes": "Pack the cucumber and tahini separately from the chicken and rice."
   },
   {
-    "title": "Ginger and Sesame Tofu Rice Bowl",
-    "description": "Crisp tofu and steamed rice with ginger, sesame and spring onions."
+    "slug": "lemon-and-herb-chickpea-salad",
+    "title": "Lemon and Herb Chickpea Salad",
+    "description": "Chickpeas, cucumber and tomatoes tossed with fresh parsley and a lemon dressing.",
+    "cuisine": "Middle Eastern",
+    "collection_tags": [
+      "main-course",
+      "quick-meal",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned chickpeas",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "cucumber",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "cherry tomatoes",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Halved"
+      },
+      {
+        "name": "red onion",
+        "quantity": {
+          "numerator": 40,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Finely diced"
+      },
+      {
+        "name": "flat-leaf parsley",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Chopped"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "fine sea salt",
+        "quantity": null,
+        "unit": null,
+        "note": "To taste"
+      }
+    ],
+    "steps": [
+      "Drain and rinse the chickpeas. Let them drain while you prepare the vegetables.",
+      "Combine the chickpeas, cucumber, tomatoes, onion and parsley in a large bowl.",
+      "Whisk the lemon juice, oil, cumin and salt. Toss with the salad just before serving."
+    ],
+    "image": {
+      "path": "images/recipes/lemon-and-herb-chickpea-salad.webp",
+      "alt": "Chickpeas, diced cucumber, halved cherry tomatoes, red onion and parsley in a dark bowl."
+    },
+    "storage_notes": "Refrigerate promptly in a covered container at 0–5°C and eat within 48 hours. Follow any earlier use-by dates on the ingredients.",
+    "scaling_notes": "Use a wide mixing bowl to dress larger batches evenly.",
+    "meal_prep_notes": "Pack the dressing separately so the cucumber stays crisp."
+  },
+  {
+    "slug": "mujaddara-with-caramelised-onions",
+    "title": "Mujaddara with Caramelised Onions",
+    "description": "Brown lentils and basmati rice topped with deeply browned onions.",
+    "cuisine": "Middle Eastern",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 45,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "dried brown lentils",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "basmati rice",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onions",
+        "quantity": {
+          "numerator": 450,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Thinly sliced"
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "salt",
+        "quantity": null,
+        "unit": null,
+        "note": "To taste"
+      }
+    ],
+    "steps": [
+      "Rinse the lentils and simmer in plenty of water until partly tender, about 15 minutes. Drain.",
+      "Cook the onions in the oil over medium-low heat, stirring frequently, until deep golden, about 30 minutes.",
+      "Rinse the rice and add it to a saucepan with the lentils, cumin and enough water for absorption cooking. Cover and simmer until tender, then rest off the heat for 10 minutes.",
+      "Fluff the rice and lentils and top with the onions."
+    ],
+    "image": {
+      "path": "images/recipes/mujaddara-with-caramelised-onions.webp",
+      "alt": "Brown lentils and basmati rice under deeply caramelised sliced onions."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Caramelise larger quantities of onions in two pans to avoid steaming.",
+    "meal_prep_notes": "Pack the crispest onions separately for topping."
+  },
+  {
+    "slug": "baked-falafel-with-tahini",
+    "title": "Baked Falafel with Tahini",
+    "description": "Herb-filled baked chickpea patties with a lemon tahini sauce.",
+    "cuisine": "Middle Eastern",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 25,
+    "cook_minutes": 25,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "dried chickpeas",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Soaked overnight in the fridge and drained"
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 80,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "parsley",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground coriander",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "baking powder",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "tahini",
+        "quantity": {
+          "numerator": 50,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Pulse the drained soaked chickpeas, onion, herbs, garlic and spices in a food processor until finely granular. Mix in the baking powder and shape into small flattened patties.",
+      "Brush the patties with oil and bake on a lined tray at 220°C (200°C fan) for 22–25 minutes, turning halfway, until golden and cooked through.",
+      "Whisk the tahini and lemon juice with enough cold water to make a spoonable sauce and serve alongside."
+    ],
+    "image": {
+      "path": "images/recipes/baked-falafel-with-tahini.webp",
+      "alt": "Baked chickpea falafel with a crisp brown crust and green herb interior, served with tahini."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Keep patty thickness consistent as the batch grows.",
+    "meal_prep_notes": "Store the tahini sauce separately from the falafel."
+  },
+  {
+    "slug": "shakshuka",
+    "title": "Shakshuka",
+    "description": "Eggs poached in a spiced tomato and red pepper sauce.",
+    "cuisine": "Middle Eastern",
+    "collection_tags": [
+      "breakfast",
+      "main-course",
+      "quick-meal"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "large eggs",
+        "quantity": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 800,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "red pepper",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "cloves",
+        "note": "Chopped"
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "sweet paprika",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "parsley",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Soften the onion and pepper in the oil in a wide frying pan. Stir in the garlic and spices, then add the tomatoes.",
+      "Simmer until the sauce thickens. Make a well for each egg and crack them into the sauce.",
+      "Cover and cook gently until the whites and yolks are set. Scatter over chopped parsley."
+    ],
+    "image": {
+      "path": "images/recipes/shakshuka.webp",
+      "alt": "Poached eggs in a chunky red tomato and red pepper sauce in a dark skillet."
+    },
+    "storage_notes": "For meal prep, cool and refrigerate the tomato and pepper base within 2 hours at 0–5°C. Use within 48 hours or freeze after cooling.",
+    "reheating_notes": "Bring the sauce to steaming hot throughout before adding fresh eggs. Cook the eggs until set.",
+    "scaling_notes": "Use a second pan if the eggs cannot sit in a single layer.",
+    "meal_prep_notes": "Make the tomato base ahead and cook the eggs in just the portion you plan to serve."
+  },
+  {
+    "slug": "date-and-tahini-cookies",
+    "title": "Date and Tahini Cookies",
+    "description": "Soft sesame cookies studded with chopped dates.",
+    "cuisine": "Middle Eastern",
+    "collection_tags": [
+      "dessert",
+      "quick-meal"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 14,
+    "difficulty": "easy",
+    "default_servings": 12,
+    "ingredients": [
+      {
+        "name": "plain flour",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tahini",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "light brown sugar",
+        "quantity": {
+          "numerator": 75,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "pitted dates",
+        "quantity": {
+          "numerator": 90,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Chopped"
+      },
+      {
+        "name": "egg",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "baking powder",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "fine sea salt",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "pinch",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Mix the tahini, sugar and egg. Fold in the flour, baking powder, salt and dates.",
+      "Roll equal portions of dough and flatten slightly on a lined tray, leaving space between portions.",
+      "Bake at 180°C (160°C fan) for 12–14 minutes, until the edges are golden. Cool on the tray before lifting."
+    ],
+    "image": {
+      "path": "images/recipes/date-and-tahini-cookies.webp",
+      "alt": "Round golden tahini cookies studded with chopped dates."
+    },
+    "storage_notes": "Cool completely before sealing in an airtight container. Freeze individually wrapped portions for longer storage.",
+    "scaling_notes": "Use extra trays for a larger batch.",
+    "meal_prep_notes": "Portion the dough evenly so the cookies finish at the same time."
+  },
+  {
+    "slug": "chana-masala",
+    "title": "Chana Masala",
+    "description": "Chickpeas simmered in a spiced tomato gravy.",
+    "cuisine": "South Asian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned chickpeas",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Finely diced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fresh ginger",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "garam masala",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground coriander",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Fry the onion in the oil until golden. Grate in the garlic and ginger and stir in the ground spices.",
+      "Add the tomatoes, then simmer until thick. Add the chickpeas with a splash of water and simmer until the sauce clings to them.",
+      "Crush a spoonful of chickpeas against the pan to thicken the gravy. Finish with lemon juice and coriander."
+    ],
+    "image": {
+      "path": "images/recipes/chana-masala.webp",
+      "alt": "Chickpeas in a thick tomato and spice gravy with fresh coriander."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a wide pan to keep evaporation steady in a larger batch.",
+    "meal_prep_notes": "Divide the curry into shallow single-meal portions before chilling."
+  },
+  {
+    "slug": "chicken-tikka-rice-bowls",
+    "title": "Chicken Tikka Rice Bowls",
+    "description": "Yoghurt-spiced roast chicken with basmati rice and cucumber.",
+    "cuisine": "South Asian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep",
+      "high-protein"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless skinless chicken breast",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "plain yoghurt",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "basmati rice",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cucumber",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fresh ginger",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garam masala",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "paprika",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Mix the yoghurt, lemon juice, grated ginger and garlic, and ground spices. Coat the diced chicken and marinate in the fridge while the oven heats.",
+      "Spread the chicken on a lined tray and roast at 220°C (200°C fan) for 18–22 minutes until cooked through.",
+      "Cook the rice according to the packet. Top with the chicken, diced cucumber and chopped coriander."
+    ],
+    "image": {
+      "path": "images/recipes/chicken-tikka-rice-bowls.webp",
+      "alt": "Charred chicken tikka cubes with basmati rice, diced cucumber and coriander."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Spread chicken across more trays when increasing the batch.",
+    "meal_prep_notes": "Pack the cucumber separately to keep it crisp."
+  },
+  {
+    "slug": "masoor-dal",
+    "title": "Masoor Dal",
+    "description": "Soft red lentils with tomatoes, cumin and a squeeze of lemon.",
+    "cuisine": "South Asian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "dried split red lentils",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fresh ginger",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "cumin seeds",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground turmeric",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "water",
+        "quantity": {
+          "numerator": 750,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Rinse the lentils. Fry the chopped onion in the oil until softened, then stir in the cumin, grated garlic and ginger and turmeric.",
+      "Add the lentils, tomatoes and water. Simmer, stirring occasionally, until the lentils are tender and beginning to break down.",
+      "Adjust the thickness with hot water and finish with lemon juice and chopped coriander."
+    ],
+    "image": {
+      "path": "images/recipes/masoor-dal.webp",
+      "alt": "Golden orange red lentil dal topped with a little cumin and coriander."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Leave room for the lentils to foam in a deep pot.",
+    "meal_prep_notes": "Chill in single-meal tubs and let the dal down with water when reheating."
+  },
+  {
+    "slug": "vegetable-poha",
+    "title": "Vegetable Poha",
+    "description": "Turmeric-seasoned flattened rice with peas, carrots and roasted peanuts.",
+    "cuisine": "South Asian",
+    "collection_tags": [
+      "breakfast",
+      "quick-meal"
+    ],
+    "prep_minutes": 12,
+    "cook_minutes": 12,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "thick poha flakes",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "frozen peas",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "carrot",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Finely diced"
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "unsalted roasted peanuts",
+        "quantity": {
+          "numerator": 40,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "mustard seeds",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground turmeric",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Rinse the poha briefly in a sieve, drain it and set it aside until pliable. Heat the oil and let the mustard seeds pop.",
+      "Fry the chopped onion and carrot until the carrot is tender. Add peas and turmeric and cook until the peas are hot.",
+      "Fold in the poha and steam briefly under a lid until tender. Finish with lemon juice and peanuts."
+    ],
+    "image": {
+      "path": "images/recipes/vegetable-poha.webp",
+      "alt": "Yellow turmeric flattened rice with peas, carrot and roasted peanuts."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Cook large batches in a wide pan and fold gently so the flakes stay whole.",
+    "meal_prep_notes": "Keep peanuts separate to retain their crunch."
+  },
+  {
+    "slug": "aloo-gobi",
+    "title": "Aloo Gobi",
+    "description": "Spiced roasted cauliflower and potatoes with fresh coriander.",
+    "cuisine": "South Asian",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "cauliflower florets",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "waxy potatoes",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Cut into small cubes"
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground coriander",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground turmeric",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "chilli powder",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Heat the oven to 220°C (200°C fan). Toss the potatoes with oil and spices and start roasting them on a tray.",
+      "After about 10 minutes, toss the cauliflower through the seasoned oil on the tray and roast until both vegetables are tender, about 20 minutes more.",
+      "Finish with lemon juice and coriander. Turn the vegetables once while roasting for even browning."
+    ],
+    "image": {
+      "path": "images/recipes/aloo-gobi.webp",
+      "alt": "Turmeric roasted potato cubes and cauliflower florets with coriander."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Spread the vegetables over extra trays when scaling up.",
+    "meal_prep_notes": "Pack the vegetables separately from any wet accompaniment."
+  },
+  {
+    "slug": "cardamom-rice-kheer",
+    "title": "Cardamom Rice Kheer",
+    "description": "Creamy cardamom rice pudding with chopped pistachios.",
+    "cuisine": "South Asian",
+    "collection_tags": [
+      "dessert"
+    ],
+    "prep_minutes": 5,
+    "cook_minutes": 35,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "basmati rice",
+        "quantity": {
+          "numerator": 80,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "whole milk",
+        "quantity": {
+          "numerator": 800,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "caster sugar",
+        "quantity": {
+          "numerator": 45,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "green cardamom",
+        "quantity": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "unit": "pods",
+        "note": "Lightly crushed"
+      },
+      {
+        "name": "unsalted pistachios",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Chopped"
+      }
+    ],
+    "steps": [
+      "Rinse the rice. Bring the milk and cardamom to a gentle simmer in a heavy saucepan.",
+      "Add the rice and simmer gently, stirring often, until the rice is very soft and the milk thickens. Stir in the sugar until dissolved.",
+      "Remove the cardamom pods. Serve warm or properly chilled, with pistachios scattered over the top."
+    ],
+    "image": {
+      "path": "images/recipes/cardamom-rice-kheer.webp",
+      "alt": "Creamy white cardamom rice pudding with chopped pistachios."
+    },
+    "storage_notes": "Divide into shallow containers and cool the rice quickly, ideally within 1 hour. Refrigerate at 0–5°C and eat within 24 hours.",
+    "scaling_notes": "Use a wide, heavy saucepan and stir more often for a larger batch.",
+    "meal_prep_notes": "Keep the pistachios separate until serving."
+  },
+  {
+    "slug": "ginger-and-sesame-tofu-rice-bowls",
+    "title": "Ginger and Sesame Tofu Rice Bowls",
+    "description": "Crisp tofu and steamed rice with ginger, sesame and spring onions.",
+    "cuisine": "Southeast Asian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "firm tofu",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained and patted dry"
+      },
+      {
+        "name": "jasmine rice",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cornflour",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "soy sauce",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and choose an alcohol-free product"
+      },
+      {
+        "name": "fresh ginger",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "sesame oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "sesame seeds",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "spring onions",
+        "quantity": {
+          "numerator": 60,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Cook the rice as directed on the packet. Cube the tofu, coat it in cornflour and fry it in vegetable oil until golden on all sides.",
+      "Stir together the soy sauce, grated ginger and sesame oil. Toss with the tofu briefly over the heat.",
+      "Divide the rice and tofu into bowls and add sliced spring onions and sesame."
+    ],
+    "image": {
+      "path": "images/recipes/ginger-and-sesame-tofu-rice-bowls.webp",
+      "alt": "Crisp golden tofu cubes and sesame seeds over steamed rice with spring onions."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Fry tofu in batches to prevent crowding.",
+    "meal_prep_notes": "Pack spring onions separately and keep the tofu above the rice."
+  },
+  {
+    "slug": "thai-basil-chicken",
+    "title": "Thai Basil Chicken",
+    "description": "Minced chicken with chilli and fragrant basil, served with jasmine rice.",
+    "cuisine": "Southeast Asian",
+    "collection_tags": [
+      "main-course",
+      "quick-meal",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified chicken mince",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "jasmine rice",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "red chillies",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "Thai basil leaves",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "soy sauce",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and choose an alcohol-free product"
+      },
+      {
+        "name": "oyster sauce",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability or use alcohol-free mushroom stir-fry sauce"
+      },
+      {
+        "name": "light brown sugar",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Cook the rice as directed. Finely chop the garlic and chillies, then fry them briefly in the oil in a hot wok.",
+      "Add the mince and break it into small pieces, cooking until completely cooked through. Stir in the sauces and sugar with a splash of water.",
+      "Take the wok off the heat, fold in the basil and serve with rice."
+    ],
+    "image": {
+      "path": "images/recipes/thai-basil-chicken.webp",
+      "alt": "Minced chicken stir fry with glossy basil leaves and sliced red chilli next to jasmine rice."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Brown larger batches of mince separately in the wok.",
+    "meal_prep_notes": "Keep the fresh basil for the end of cooking, then portion with rice."
+  },
+  {
+    "slug": "lemongrass-chicken-and-rice-noodle-bowls",
+    "title": "Lemongrass Chicken and Rice Noodle Bowls",
+    "description": "Seared lemongrass chicken with rice noodles, cucumber, carrot and mint.",
+    "cuisine": "Southeast Asian",
+    "collection_tags": [
+      "main-course",
+      "high-protein"
+    ],
+    "prep_minutes": 20,
+    "cook_minutes": 15,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless skinless chicken breast",
+        "quantity": {
+          "numerator": 550,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dried rice vermicelli",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cucumber",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lemongrass",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Tender inner part, minced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lime juice",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fish sauce",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and choose an alcohol-free product"
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "mint leaves",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Toss thin chicken strips with lemongrass, garlic, oil and half the fish sauce. Cook in a hot pan until cooked through.",
+      "Prepare the noodles according to the packet, then drain. Cut the cucumber and carrot into matchsticks.",
+      "Mix lime juice and the remaining fish sauce. Divide the noodles, vegetables and chicken into bowls, then add dressing and mint."
+    ],
+    "image": {
+      "path": "images/recipes/lemongrass-chicken-and-rice-noodle-bowls.webp",
+      "alt": "Sliced seared lemongrass chicken over fine rice noodles with cucumber, carrot and mint."
+    },
+    "storage_notes": "Separate the noodles and chicken into shallow containers. Cool and refrigerate within 2 hours at 0–5°C. Eat within 48 hours.",
+    "reheating_notes": "Reheat the chicken once until steaming hot throughout. Keep the salad vegetables and dressing cold.",
+    "scaling_notes": "Sear the chicken in batches if it cannot lie in one layer.",
+    "meal_prep_notes": "Pack the dressing and crisp vegetables separately from the noodles."
+  },
+  {
+    "slug": "indonesian-gado-gado",
+    "title": "Indonesian Gado-Gado",
+    "description": "Cooked vegetables, egg and tofu with a lime and peanut dressing.",
+    "cuisine": "Southeast Asian",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 25,
+    "cook_minutes": 20,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "waxy potatoes",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "green beans",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "firm tofu",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "cucumber",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "smooth peanut butter",
+        "quantity": {
+          "numerator": 80,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lime juice",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "soy sauce",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and choose an alcohol-free product"
+      },
+      {
+        "name": "light brown sugar",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Boil sliced potatoes until tender, adding the beans toward the end. Boil the eggs in a separate pan until hard-set, then cool and peel.",
+      "Pat the tofu dry, cube it and fry in the oil until golden. Slice the cucumber.",
+      "Whisk peanut butter, lime juice, soy sauce and sugar with warm water until pourable. Arrange the vegetables, tofu and quartered eggs and dress just before serving."
+    ],
+    "image": {
+      "path": "images/recipes/indonesian-gado-gado.webp",
+      "alt": "Tofu, quartered eggs, green beans, boiled potato and cucumber with peanut dressing."
+    },
+    "storage_notes": "Refrigerate promptly in a covered container at 0–5°C and eat within 48 hours. Follow any earlier use-by dates on the ingredients.",
+    "scaling_notes": "Cook the vegetables in stages to preserve their texture.",
+    "meal_prep_notes": "Keep the dressing separate from the vegetables and eggs."
+  },
+  {
+    "slug": "filipino-chicken-adobo",
+    "title": "Filipino Chicken Adobo",
+    "description": "Chicken thighs braised in a savoury soy and vinegar sauce with bay leaves.",
+    "cuisine": "Southeast Asian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 35,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless chicken thighs",
+        "quantity": {
+          "numerator": 650,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "jasmine rice",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cane vinegar",
+        "quantity": {
+          "numerator": 60,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "soy sauce",
+        "quantity": {
+          "numerator": 45,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and choose an alcohol-free product"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "bay leaves",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "black peppercorns",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "water",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Brown the chicken in oil. Add crushed garlic, vinegar, soy sauce, water, bay and peppercorns and bring to a simmer.",
+      "Cover and simmer until the chicken is cooked through and tender. Uncover and reduce the sauce until glossy.",
+      "Cook the rice as directed and spoon the adobo and sauce over it. Remove the bay leaves before serving."
+    ],
+    "image": {
+      "path": "images/recipes/filipino-chicken-adobo.webp",
+      "alt": "Glossy dark soy-vinegar braised chicken thighs, bay leaves and white rice."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Brown the chicken in batches, then return it all to the sauce.",
+    "meal_prep_notes": "Pack rice and adobo in separate sections so the rice stays fluffy."
+  },
+  {
+    "slug": "mango-sticky-rice",
+    "title": "Mango Sticky Rice",
+    "description": "Sweet coconut sticky rice with ripe mango.",
+    "cuisine": "Southeast Asian",
+    "collection_tags": [
+      "dessert"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "Thai glutinous rice",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Soaked in the fridge for at least 4 hours"
+      },
+      {
+        "name": "coconut milk",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "caster sugar",
+        "quantity": {
+          "numerator": 35,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fine sea salt",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 4
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ripe mango flesh",
+        "quantity": {
+          "numerator": 350,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Sliced"
+      }
+    ],
+    "steps": [
+      "Drain the soaked rice and steam it over simmering water until tender, about 20–25 minutes.",
+      "Heat the coconut milk with sugar and salt until dissolved. Reserve a little sauce for serving and fold the rest through the warm rice.",
+      "Cover briefly to let the coconut mixture absorb. Portion with mango and drizzle with reserved sauce."
+    ],
+    "image": {
+      "path": "images/recipes/mango-sticky-rice.webp",
+      "alt": "Sliced ripe golden mango with sticky white rice and coconut cream."
+    },
+    "storage_notes": "Divide into shallow containers and cool the rice quickly, ideally within 1 hour. Refrigerate at 0–5°C and eat within 24 hours.",
+    "scaling_notes": "Keep the rice in a shallow layer in the steamer or steam in batches.",
+    "meal_prep_notes": "Pack the mango separately and add just before serving."
+  },
+  {
+    "slug": "moroccan-chicken-and-preserved-lemon-tagine",
+    "title": "Moroccan Chicken and Preserved Lemon Tagine",
+    "description": "Tender chicken braised with green olives, preserved lemon and ginger.",
+    "cuisine": "North African",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 40,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless chicken thighs",
+        "quantity": {
+          "numerator": 700,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onions",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Sliced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "preserved lemon rind",
+        "quantity": {
+          "numerator": 40,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Rinsed, check alcohol-free ingredients"
+      },
+      {
+        "name": "green olives",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Pitted, check alcohol-free brine"
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "ground ginger",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground turmeric",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "chicken stock",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Use halal-certified stock"
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Brown the chicken in oil in a wide casserole. Lift it out and soften the onion and garlic in the same pan.",
+      "Stir in the ginger and turmeric, return the chicken and add the stock. Cover and simmer gently until cooked through and tender.",
+      "Add sliced preserved lemon rind and olives for the final few minutes. Scatter with coriander."
+    ],
+    "image": {
+      "path": "images/recipes/moroccan-chicken-and-preserved-lemon-tagine.webp",
+      "alt": "Tender chicken thighs braised with green olives and preserved lemon strips."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a wide lidded pot so the chicken braises in one layer.",
+    "meal_prep_notes": "Portion the chicken with its sauce so it stays moist."
+  },
+  {
+    "slug": "tunisian-lablabi",
+    "title": "Tunisian Lablabi",
+    "description": "Cumin-scented chickpea broth poured over torn bread with harissa and egg.",
+    "cuisine": "North African",
+    "collection_tags": [
+      "main-course",
+      "quick-meal"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned chickpeas",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": {
+          "numerator": 750,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "crusty bread",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "harissa",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Simmer the chickpeas with stock, crushed garlic and cumin until the broth is fragrant. Crush a few chickpeas to give it body.",
+      "Boil the eggs until hard-set and peel them. Tear the bread into serving bowls.",
+      "Ladle the chickpeas and hot broth over the bread. Top with halved eggs and finish with harissa, lemon and a little oil."
+    ],
+    "image": {
+      "path": "images/recipes/tunisian-lablabi.webp",
+      "alt": "Tunisian chickpea broth over torn bread with harissa and a halved cooked egg."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Bring the chickpea broth to steaming hot throughout once, then pour it over the bread and add the egg.",
+    "scaling_notes": "Use a deep saucepan for extra broth.",
+    "meal_prep_notes": "Store the broth, bread and eggs separately and assemble just before eating."
+  },
+  {
+    "slug": "moroccan-lentil-and-tomato-soup",
+    "title": "Moroccan Lentil and Tomato Soup",
+    "description": "Tomato and brown lentil soup with warming spices and coriander.",
+    "cuisine": "North African",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "dried brown lentils",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "carrot",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground ginger",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cinnamon",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": {
+          "numerator": 900,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Fry the carrot and onion in oil until softened. Add crushed garlic and spices and cook briefly.",
+      "Rinse the lentils and add them with the tomatoes and stock. Simmer until the lentils are fully tender, adding water if the soup thickens too much.",
+      "Taste and finish with chopped coriander."
+    ],
+    "image": {
+      "path": "images/recipes/moroccan-lentil-and-tomato-soup.webp",
+      "alt": "Rust-red Moroccan soup with brown lentils, tomato and coriander."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a deep pot with room for the soup to bubble.",
+    "meal_prep_notes": "Add freshly chopped coriander to each portion at serving time."
+  },
+  {
+    "slug": "algerian-chicken-and-vegetable-couscous",
+    "title": "Algerian Chicken and Vegetable Couscous",
+    "description": "Fluffy couscous with chicken, chickpeas and tender vegetables in a spiced broth.",
+    "cuisine": "North African",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 20,
+    "cook_minutes": 45,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless chicken thighs",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "couscous",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tinned chickpeas",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "turnip",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "courgette",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tomato purée",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ras el hanout",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "chicken stock",
+        "quantity": {
+          "numerator": 700,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Use halal-certified stock"
+      }
+    ],
+    "steps": [
+      "Brown the chicken in oil and soften the sliced onion. Stir in tomato purée and spice blend, then add the stock.",
+      "Add the carrots and turnip in chunks, cover and simmer. Add chunks of courgette and the chickpeas near the end and cook until the vegetables are tender and the chicken is cooked through.",
+      "Hydrate the couscous with boiling water according to the packet and fluff with a fork. Serve with chicken, vegetables and broth."
+    ],
+    "image": {
+      "path": "images/recipes/algerian-chicken-and-vegetable-couscous.webp",
+      "alt": "Fluffy couscous with chicken and chunks of carrot, courgette and turnip."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Add courgette late even when cooking a larger batch.",
+    "meal_prep_notes": "Pack broth separately from couscous to keep the grains from becoming soft."
+  },
+  {
+    "slug": "moroccan-carrot-and-cumin-salad",
+    "title": "Moroccan Carrot and Cumin Salad",
+    "description": "Tender sliced carrots in a bright cumin, lemon and parsley dressing.",
+    "cuisine": "North African",
+    "collection_tags": [
+      "quick-meal"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 12,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 550,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Cut into rounds"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "flat-leaf parsley",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Chopped"
+      },
+      {
+        "name": "salt",
+        "quantity": null,
+        "unit": null,
+        "note": "To taste"
+      }
+    ],
+    "steps": [
+      "Steam the carrot rounds until just tender. Spread them out briefly to let steam escape.",
+      "Whisk lemon juice, oil, cumin and salt. Toss through the carrots while still warm.",
+      "Fold in the parsley and serve warm or chill promptly to serve cold."
+    ],
+    "image": {
+      "path": "images/recipes/moroccan-carrot-and-cumin-salad.webp",
+      "alt": "Cooked sliced carrots dressed with cumin, lemon and chopped parsley."
+    },
+    "storage_notes": "Refrigerate promptly in a covered container at 0–5°C and eat within 48 hours. Follow any earlier use-by dates on the ingredients.",
+    "scaling_notes": "Steam extra carrots in batches rather than packing the basket.",
+    "meal_prep_notes": "Pack separately from grain bowls to keep the dressing contained."
+  },
+  {
+    "slug": "moroccan-orange-and-cinnamon-salad",
+    "title": "Moroccan Orange and Cinnamon Salad",
+    "description": "Fresh orange rounds lightly dusted with cinnamon.",
+    "cuisine": "North African",
+    "collection_tags": [
+      "dessert",
+      "quick-meal"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "oranges",
+        "quantity": {
+          "numerator": 650,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Peeled weight"
+      },
+      {
+        "name": "ground cinnamon",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Peel the oranges, removing the white pith, and slice across the segments.",
+      "Overlap the slices on a platter and spoon over any juice from the board.",
+      "Dust lightly with cinnamon just before serving."
+    ],
+    "image": {
+      "path": "images/recipes/moroccan-orange-and-cinnamon-salad.webp",
+      "alt": "Thin peeled orange rounds arranged on a dark plate with a light cinnamon dusting."
+    },
+    "storage_notes": "Refrigerate promptly in a covered container at 0–5°C and eat within 48 hours. Follow any earlier use-by dates on the ingredients.",
+    "scaling_notes": "Layer on several platters rather than piling the slices.",
+    "meal_prep_notes": "Slice the oranges ahead and add cinnamon just before serving."
+  },
+  {
+    "slug": "greek-lemon-chicken-and-potatoes",
+    "title": "Greek Lemon Chicken and Potatoes",
+    "description": "Roasted lemon and oregano chicken with golden potato wedges.",
+    "cuisine": "Mediterranean",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 45,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless chicken thighs",
+        "quantity": {
+          "numerator": 700,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "waxy potatoes",
+        "quantity": {
+          "numerator": 800,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Cut into wedges"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 50,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 35,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dried oregano",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "chicken stock",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Use halal-certified stock"
+      }
+    ],
+    "steps": [
+      "Toss the wedges with half the oil and oregano and roast at 220°C (200°C fan) for about 15 minutes.",
+      "Toss the chicken with the remaining oil and oregano, lemon juice and crushed garlic. Add to the pan with the stock.",
+      "Roast until the potato edges are golden and the chicken is cooked through, about 25–30 minutes more. Spoon over the pan juices."
+    ],
+    "image": {
+      "path": "images/recipes/greek-lemon-chicken-and-potatoes.webp",
+      "alt": "Roast chicken thighs and golden potato wedges with lemon and oregano."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Use extra roasting trays if the potato wedges overlap.",
+    "meal_prep_notes": "Portion with pan juices to help keep the chicken moist."
+  },
+  {
+    "slug": "greek-baked-giant-beans",
+    "title": "Greek Baked Giant Beans",
+    "description": "Butter beans baked with tomatoes, carrot, oregano and parsley.",
+    "cuisine": "Mediterranean",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 45,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned butter beans",
+        "quantity": {
+          "numerator": 700,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "passata",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "carrot",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 35,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dried oregano",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "parsley",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Soften onion and carrot in part of the oil. Stir in crushed garlic, oregano and passata and simmer briefly.",
+      "Fold in the beans and transfer to a shallow baking dish. Bake at 200°C (180°C fan) until the sauce bubbles and thickens, about 30 minutes.",
+      "Drizzle with the remaining oil and scatter with parsley."
+    ],
+    "image": {
+      "path": "images/recipes/greek-baked-giant-beans.webp",
+      "alt": "Greek gigantes butter beans baked in a rich tomato and herb sauce."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Split larger batches between shallow baking dishes.",
+    "meal_prep_notes": "Portion beans with enough sauce to cover them when storing."
+  },
+  {
+    "slug": "spanish-tortilla",
+    "title": "Spanish Tortilla",
+    "description": "A thick Spanish omelette with layers of tender potato and onion.",
+    "cuisine": "Mediterranean",
+    "collection_tags": [
+      "breakfast",
+      "main-course"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "waxy potatoes",
+        "quantity": {
+          "numerator": 550,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Thinly sliced"
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Thinly sliced"
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 50,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "salt",
+        "quantity": null,
+        "unit": null,
+        "note": "To taste"
+      }
+    ],
+    "steps": [
+      "Cook the potato and onion gently in the oil, stirring occasionally, until tender. Drain excess oil and allow the vegetables to cool slightly.",
+      "Beat the eggs with salt and fold in the potato and onion. Cook in a lightly oiled nonstick pan over low to medium heat until the sides set.",
+      "Turn carefully using a flat plate, then cook the second side until the centre is set. Let it rest before slicing."
+    ],
+    "image": {
+      "path": "images/recipes/spanish-tortilla.webp",
+      "alt": "Thick Spanish egg potato omelette with a cut wedge revealing potato slices."
+    },
+    "storage_notes": "Cut into wedges, cool and refrigerate within 2 hours at 0–5°C. Eat within 48 hours.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Cook a large batch as two tortillas so the centre sets evenly.",
+    "meal_prep_notes": "Chill cut wedges and pack them separately from any wet salad."
+  },
+  {
+    "slug": "greek-spinach-and-feta-pie",
+    "title": "Greek Spinach and Feta Pie",
+    "description": "Crisp filo layered around spinach, feta and dill.",
+    "cuisine": "Mediterranean",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 25,
+    "cook_minutes": 40,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "fresh spinach",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "feta",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Choose vegetarian-rennet feta and verify halal suitability"
+      },
+      {
+        "name": "filo pastry",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "spring onions",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dill",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 45,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Wilt the spinach in a pan, cool it and squeeze out the excess liquid. Chop and mix it with crumbled feta, eggs, spring onions and dill.",
+      "Brush the filo sheets with oil as you layer half in the tin. Add the filling and top with the remaining oiled sheets.",
+      "Score the top and bake at 200°C (180°C fan) until golden and the filling is set, about 35–40 minutes."
+    ],
+    "image": {
+      "path": "images/recipes/greek-spinach-and-feta-pie.webp",
+      "alt": "Cut squares of crisp golden filo spanakopita with spinach and feta filling."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on a tray until steaming hot in the centre. Use the oven to keep the filo crisp.",
+    "scaling_notes": "Keep the filling depth consistent across tins to preserve the bake time.",
+    "meal_prep_notes": "Chill and drain the spinach filling before assembling the pie."
+  },
+  {
+    "slug": "spanish-chickpeas-with-spinach",
+    "title": "Spanish Chickpeas with Spinach",
+    "description": "Chickpeas and wilted spinach in a smoky paprika sauce.",
+    "cuisine": "Mediterranean",
+    "collection_tags": [
+      "main-course",
+      "quick-meal",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned chickpeas",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "fresh spinach",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "stale bread",
+        "quantity": {
+          "numerator": 70,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "water",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Toast the bread and garlic in some of the oil, then crush with paprika, cumin and a little water to form a rough paste.",
+      "Simmer the chickpeas with the paste and remaining water until the liquid thickens.",
+      "Add the spinach in handfuls and cook until wilted. Finish with the remaining oil and lemon juice."
+    ],
+    "image": {
+      "path": "images/recipes/spanish-chickpeas-with-spinach.webp",
+      "alt": "Spanish chickpeas and wilted spinach in a smoky paprika sauce."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Add spinach in smaller batches so it wilts evenly.",
+    "meal_prep_notes": "Pack in single-meal tubs and add fresh lemon when serving."
+  },
+  {
+    "slug": "greek-yoghurt-with-honey-and-walnuts",
+    "title": "Greek Yoghurt with Honey and Walnuts",
+    "description": "Thick Greek yoghurt topped with honey and toasted walnuts.",
+    "cuisine": "Mediterranean",
+    "collection_tags": [
+      "breakfast",
+      "dessert",
+      "quick-meal"
+    ],
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "plain Greek yoghurt",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "honey",
+        "quantity": {
+          "numerator": 40,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "toasted unsalted walnuts",
+        "quantity": {
+          "numerator": 60,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Roughly chopped"
+      }
+    ],
+    "steps": [
+      "Spoon the yoghurt into bowls and smooth the surface slightly.",
+      "Drizzle with honey and scatter the walnuts over just before serving."
+    ],
+    "image": {
+      "path": "images/recipes/greek-yoghurt-with-honey-and-walnuts.webp",
+      "alt": "Thick white Greek yoghurt with honey drizzle and walnut pieces."
+    },
+    "storage_notes": "Refrigerate promptly in a covered container at 0–5°C and eat within 48 hours. Follow any earlier use-by dates on the ingredients.",
+    "scaling_notes": "Use individual cups for a larger breakfast batch.",
+    "meal_prep_notes": "Store walnuts separately to keep them crisp."
+  },
+  {
+    "slug": "beef-burrito-bowls",
+    "title": "Beef Burrito Bowls",
+    "description": "Spiced beef, black beans, sweetcorn and fresh salsa over rice.",
+    "cuisine": "Latin American",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified lean beef mince",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "long-grain rice",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tinned black beans",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "sweetcorn",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained"
+      },
+      {
+        "name": "tomatoes",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "red onion",
+        "quantity": {
+          "numerator": 80,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lime juice",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Cook the rice as directed. Brown the mince in oil, breaking it up, until no pink remains. Add the spices and heat the black beans and sweetcorn through with the beef.",
+      "Dice the tomatoes and red onion and toss with lime and chopped coriander.",
+      "Portion rice and beef mixture into bowls and spoon over the salsa."
+    ],
+    "image": {
+      "path": "images/recipes/beef-burrito-bowls.webp",
+      "alt": "Spiced ground beef, rice, black beans, sweetcorn and salsa in a bowl."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Brown the beef in batches so it colours rather than steams.",
+    "meal_prep_notes": "Pack the fresh salsa separately from the hot components."
+  },
+  {
+    "slug": "mexican-black-bean-and-sweet-potato-tacos",
+    "title": "Mexican Black Bean and Sweet Potato Tacos",
+    "description": "Soft corn tortillas filled with roasted sweet potato, black beans and crisp cabbage.",
+    "cuisine": "Latin American",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "sweet potato",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "tinned black beans",
+        "quantity": {
+          "numerator": 320,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "small corn tortillas",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "red cabbage",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Shredded"
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lime juice",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "coriander leaves",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Toss the sweet potato cubes in oil, paprika and cumin. Roast at 220°C (200°C fan) until tender and browned, about 20–25 minutes.",
+      "Warm the beans with a splash of water and toss the cabbage with lime juice.",
+      "Warm the tortillas, then fill with sweet potato, beans and cabbage. Top with coriander."
+    ],
+    "image": {
+      "path": "images/recipes/mexican-black-bean-and-sweet-potato-tacos.webp",
+      "alt": "Soft corn tortillas with roasted sweet potato cubes, black beans, cabbage and lime."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Use two trays for larger quantities of sweet potato.",
+    "meal_prep_notes": "Pack warmable filling, cabbage and tortillas separately."
+  },
+  {
+    "slug": "peruvian-green-chicken-and-rice",
+    "title": "Peruvian Green Chicken and Rice",
+    "description": "Peruvian-style chicken and coriander rice with peas and carrots.",
+    "cuisine": "Latin American",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified boneless chicken thighs",
+        "quantity": {
+          "numerator": 650,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "long-grain rice",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "coriander leaves and stems",
+        "quantity": {
+          "numerator": 45,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 140,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "frozen peas",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "amarillo chilli paste",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "chicken stock",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Use halal-certified stock"
+      }
+    ],
+    "steps": [
+      "Blend the coriander with a little stock. Brown the chicken in oil and set it aside. Soften the chopped onion and garlic in the same pan and stir in the chilli paste.",
+      "Stir in rinsed rice, coriander purée, stock and carrots. Nestle the chicken on top and simmer covered until the rice is tender and the chicken is cooked through.",
+      "Add the peas toward the end and rest covered off the heat before serving."
+    ],
+    "image": {
+      "path": "images/recipes/peruvian-green-chicken-and-rice.webp",
+      "alt": "Peruvian arroz con pollo with chicken thighs, verdant coriander rice, peas and carrots."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Use a wide lidded pot that fits chicken in a single layer.",
+    "meal_prep_notes": "Spread the cooked rice into shallow portions as soon as the meal is served."
+  },
+  {
+    "slug": "colombian-arepas-with-scrambled-eggs",
+    "title": "Colombian Arepas with Scrambled Eggs",
+    "description": "Golden corn arepas with soft scrambled eggs, tomato and spring onion.",
+    "cuisine": "Latin American",
+    "collection_tags": [
+      "breakfast",
+      "quick-meal"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "precooked white maize flour",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "warm water",
+        "quantity": {
+          "numerator": 330,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "salt",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 6,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "tomato",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Diced"
+      },
+      {
+        "name": "spring onions",
+        "quantity": {
+          "numerator": 50,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Sliced"
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Mix the flour and salt with the water, adjusting as needed to make a soft dough. Rest briefly, then shape into equal rounds.",
+      "Griddle the arepas in part of the oil until golden and cooked through, turning once.",
+      "Soften the tomato and spring onions in the remaining oil. Add beaten eggs and stir until set. Split the arepas and fill just before serving."
+    ],
+    "image": {
+      "path": "images/recipes/colombian-arepas-with-scrambled-eggs.webp",
+      "alt": "Griddled golden corn arepas with soft scrambled eggs, tomato and spring onion."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Keep arepa thickness the same and use additional griddle batches.",
+    "meal_prep_notes": "Store unfilled arepas and eggs separately if making ahead."
+  },
+  {
+    "slug": "cuban-black-beans-and-rice",
+    "title": "Cuban Black Beans and Rice",
+    "description": "Slow-simmered black beans with peppers and oregano alongside white rice.",
+    "cuisine": "Latin American",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned black beans",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "long-grain rice",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "green pepper",
+        "quantity": {
+          "numerator": 130,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "dried oregano",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "bay leaf",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "lime juice",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "water",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Cook the rice according to the packet. Soften chopped pepper, onion and garlic in oil and stir in the cumin and oregano.",
+      "Add the beans, bay leaf and water and simmer until the liquid thickens. Mash some of the beans against the side of the pan for a creamy texture.",
+      "Remove the bay leaf, finish with lime juice and serve with the rice."
+    ],
+    "image": {
+      "path": "images/recipes/cuban-black-beans-and-rice.webp",
+      "alt": "Deep black Cuban stewed beans beside steamed white rice."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Use a wider saucepan when doubling the bean mixture.",
+    "meal_prep_notes": "Pack beans separately so their sauce stays concentrated."
+  },
+  {
+    "slug": "mexican-cinnamon-arroz-con-leche",
+    "title": "Mexican Cinnamon Arroz con Leche",
+    "description": "Creamy rice pudding with a warm cinnamon finish.",
+    "cuisine": "Latin American",
+    "collection_tags": [
+      "dessert"
+    ],
+    "prep_minutes": 5,
+    "cook_minutes": 35,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "short-grain rice",
+        "quantity": {
+          "numerator": 110,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "whole milk",
+        "quantity": {
+          "numerator": 750,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "water",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "caster sugar",
+        "quantity": {
+          "numerator": 45,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cinnamon",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "stick",
+        "note": null
+      },
+      {
+        "name": "ground cinnamon",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Simmer the rice in the water with the cinnamon stick until most of the water is absorbed.",
+      "Add the milk and simmer gently, stirring often, until the rice is soft and the mixture creamy.",
+      "Stir in the sugar and remove the stick. Portion and dust with ground cinnamon."
+    ],
+    "image": {
+      "path": "images/recipes/mexican-cinnamon-arroz-con-leche.webp",
+      "alt": "Creamy Mexican rice pudding lightly dusted with cinnamon."
+    },
+    "storage_notes": "Divide into shallow containers and cool the rice quickly, ideally within 1 hour. Refrigerate at 0–5°C and eat within 24 hours.",
+    "scaling_notes": "Use a deep heavy pan and keep it at a gentle simmer.",
+    "meal_prep_notes": "Portion the pudding into small pots for fast chilling."
+  },
+  {
+    "slug": "pasta-e-ceci",
+    "title": "Pasta e Ceci",
+    "description": "Small pasta and chickpeas in a tomato and rosemary broth.",
+    "cuisine": "Italian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned chickpeas",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "ditalini pasta",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "rosemary sprig",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": {
+          "numerator": 700,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability and absence of alcohol"
+      }
+    ],
+    "steps": [
+      "Soften chopped onion and garlic in the oil, then add rosemary, tomatoes, chickpeas and stock. Simmer until the flavours come together.",
+      "Remove the rosemary sprig and crush a portion of the chickpeas against the pan.",
+      "Add the pasta and simmer until just tender. Adjust the broth with hot water if it thickens too much."
+    ],
+    "image": {
+      "path": "images/recipes/pasta-e-ceci.webp",
+      "alt": "Short pasta and chickpeas in a rustic tomato broth with rosemary."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a roomy pan and stir near the end so the pasta does not stick.",
+    "meal_prep_notes": "For make-ahead portions, cook pasta separately and add it when serving."
+  },
+  {
+    "slug": "tomato-and-basil-risotto",
+    "title": "Tomato and Basil Risotto",
+    "description": "Creamy tomato risotto finished with basil and Italian-style hard cheese.",
+    "cuisine": "Italian",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 30,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "arborio rice",
+        "quantity": {
+          "numerator": 280,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "passata",
+        "quantity": {
+          "numerator": 350,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Finely diced"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": {
+          "numerator": 800,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "Italian-style hard cheese",
+        "quantity": {
+          "numerator": 40,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Choose vegetarian rennet and verify halal suitability"
+      },
+      {
+        "name": "basil leaves",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Warm the stock. Soften onion and garlic in the oil then stir the rice until its edges look translucent.",
+      "Stir in the passata and add warm stock gradually, waiting between additions and stirring regularly, until the rice is tender with a slight bite.",
+      "Take off the heat and stir through grated cheese and torn basil. Adjust with a splash of hot stock to a loose consistency."
+    ],
+    "image": {
+      "path": "images/recipes/tomato-and-basil-risotto.webp",
+      "alt": "Creamy red tomato risotto with a few fresh basil leaves."
+    },
+    "storage_notes": "Cool the rice quickly in shallow portions, ideally within 1 hour. Cover and refrigerate at 0–5°C. Use within 24 hours, or freeze promptly after cooling.",
+    "reheating_notes": "Reheat only the portion you need, once, until steaming hot throughout. Stir or turn the rice to eliminate cold spots.",
+    "scaling_notes": "Split large batches between wide pans so the rice cooks evenly.",
+    "meal_prep_notes": "Risotto has its best texture freshly made. Chill leftovers in shallow portions."
+  },
+  {
+    "slug": "baked-chicken-meatballs-with-tomato-sauce",
+    "title": "Baked Chicken Meatballs with Tomato Sauce",
+    "description": "Baked chicken meatballs simmered briefly in a tomato and basil sauce.",
+    "cuisine": "Italian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified lean chicken mince",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dried breadcrumbs",
+        "quantity": {
+          "numerator": 55,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "egg",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "passata",
+        "quantity": {
+          "numerator": 550,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "basil leaves",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dried oregano",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Mix the mince, breadcrumbs, beaten egg, oregano and half the finely grated garlic. Shape into even meatballs.",
+      "Bake on a lined tray at 220°C (200°C fan) for about 18–20 minutes until cooked through.",
+      "Soften the diced onion and remaining garlic in oil. Add passata and simmer until thick, then add the meatballs and torn basil."
+    ],
+    "image": {
+      "path": "images/recipes/baked-chicken-meatballs-with-tomato-sauce.webp",
+      "alt": "Browned chicken meatballs nestled in a red tomato and basil sauce."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use multiple trays and keep the meatballs the same diameter when scaling.",
+    "meal_prep_notes": "Freeze or chill meal-sized portions with sauce around the meatballs."
+  },
+  {
+    "slug": "ribollita",
+    "title": "Ribollita",
+    "description": "Tuscan bean, kale and bread soup with carrots and herbs.",
+    "cuisine": "Italian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 20,
+    "cook_minutes": 40,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned cannellini beans",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "kale",
+        "quantity": {
+          "numerator": 350,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Stems removed, roughly chopped"
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "celery",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "crusty bread",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": {
+          "numerator": 900,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "rosemary sprig",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      }
+    ],
+    "steps": [
+      "Cook diced onion, carrots and celery in oil until softened. Add tomatoes, stock, rosemary and beans and simmer.",
+      "Add the kale and simmer until tender. Remove the rosemary sprig.",
+      "Tear bread into the soup and simmer until thickened. Stir occasionally and add water if needed."
+    ],
+    "image": {
+      "path": "images/recipes/ribollita.webp",
+      "alt": "Rustic Tuscan bean, kale and bread soup with carrots."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a deep pot so the kale can wilt gradually.",
+    "meal_prep_notes": "Leave bread out of stored portions and add it when reheating for a fresher texture."
+  },
+  {
+    "slug": "spinach-and-ricotta-stuffed-shells",
+    "title": "Spinach and Ricotta Stuffed Shells",
+    "description": "Large pasta shells filled with spinach and ricotta and baked in tomato sauce.",
+    "cuisine": "Italian",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 25,
+    "cook_minutes": 35,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "jumbo pasta shells",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "frozen spinach",
+        "quantity": {
+          "numerator": 350,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Thawed in the fridge and squeezed dry"
+      },
+      {
+        "name": "ricotta",
+        "quantity": {
+          "numerator": 350,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "egg",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "passata",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "mozzarella",
+        "quantity": {
+          "numerator": 90,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Choose vegetarian rennet and verify halal suitability"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "dried oregano",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Boil shells until slightly firmer than the packet's serving texture. Drain and spread apart to cool.",
+      "Mix spinach, ricotta, egg and oregano. Gently heat crushed garlic in oil and add the passata.",
+      "Spread some sauce on a baking dish, fill the shells and arrange in one layer. Add the rest of the sauce and torn mozzarella. Bake at 200°C (180°C fan) until bubbling and hot through, about 25 minutes."
+    ],
+    "image": {
+      "path": "images/recipes/spinach-and-ricotta-stuffed-shells.webp",
+      "alt": "Jumbo pasta shells filled with spinach and ricotta, baked in tomato sauce."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Use another dish instead of stacking a larger batch.",
+    "meal_prep_notes": "Arrange meal-sized groups in the dish so they can be lifted out together."
+  },
+  {
+    "slug": "lemon-ricotta-cake",
+    "title": "Lemon Ricotta Cake",
+    "description": "A moist lemon cake with a tender ricotta crumb.",
+    "cuisine": "Italian",
+    "collection_tags": [
+      "dessert"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 45,
+    "difficulty": "easy",
+    "default_servings": 8,
+    "ingredients": [
+      {
+        "name": "ricotta",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "plain flour",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "caster sugar",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "unsalted butter",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Softened"
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "unwaxed lemons",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": "Finely grated zest only"
+      },
+      {
+        "name": "lemon juice",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "baking powder",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Heat the oven to 180°C (160°C fan) and line a deep cake tin. Beat butter and sugar until fluffy.",
+      "Beat in the eggs gradually, then mix in the ricotta, lemon zest and lemon juice. Fold in flour and baking powder until just combined.",
+      "Bake until golden and a skewer inserted in the centre comes out clean, about 40–45 minutes in a 20 cm round tin at the default serving size. Cool on a rack."
+    ],
+    "image": {
+      "path": "images/recipes/lemon-ricotta-cake.webp",
+      "alt": "Slice of moist pale yellow lemon ricotta cake with thin golden crust."
+    },
+    "storage_notes": "Once cooled, cover and refrigerate. Eat within 48 hours or freeze individual slices.",
+    "scaling_notes": "Keep batter depth similar by adjusting the tin size or using multiple tins.",
+    "meal_prep_notes": "Freeze cooled slices individually for easy portions."
+  },
+  {
+    "slug": "beef-cottage-pie",
+    "title": "Beef Cottage Pie",
+    "description": "Rich beef and vegetable filling under golden mashed potato.",
+    "cuisine": "British",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 25,
+    "cook_minutes": 50,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified lean beef mince",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "floury potatoes",
+        "quantity": {
+          "numerator": 800,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Peeled"
+      },
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 130,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "frozen peas",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tomato purée",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "beef stock",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Use halal-certified stock"
+      },
+      {
+        "name": "unsalted butter",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "milk",
+        "quantity": {
+          "numerator": 70,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "dried thyme",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Boil the potatoes until tender and mash with butter and milk.",
+      "Brown the mince thoroughly in oil, breaking it up. Add diced onion and carrots, then tomato purée, thyme and stock. Simmer until thick and stir in the peas.",
+      "Put the filling in a baking dish, spread the mash over it and rough up the surface with a fork. Bake at 210°C (190°C fan) until golden and bubbling."
+    ],
+    "image": {
+      "path": "images/recipes/beef-cottage-pie.webp",
+      "alt": "Portion of British minced beef and vegetable cottage pie with ridged golden mashed potato topping."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Split between dishes rather than making the filling much deeper.",
+    "meal_prep_notes": "Pack in portions with both mash and filling so they reheat evenly."
+  },
+  {
+    "slug": "red-lentil-and-vegetable-soup",
+    "title": "Red Lentil and Vegetable Soup",
+    "description": "A warming red lentil soup with carrots, leeks and celery.",
+    "cuisine": "British",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "dried split red lentils",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "carrots",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "leek",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "celery",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tomato purée",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "olive oil",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": null
+      },
+      {
+        "name": "dried thyme",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": {
+          "numerator": 1100,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": "Verify halal suitability and absence of alcohol"
+      }
+    ],
+    "steps": [
+      "Rinse the lentils. Wash the leek thoroughly and dice it with the carrot and celery.",
+      "Soften the vegetables in oil. Stir in the tomato purée and thyme, then add the lentils and stock.",
+      "Simmer until the lentils are soft. Blend a ladleful and stir it back in for a thicker soup if desired."
+    ],
+    "image": {
+      "path": "images/recipes/red-lentil-and-vegetable-soup.webp",
+      "alt": "Orange red lentil soup with carrot, leek and celery pieces."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Leave headroom for lentils to foam in a larger pot.",
+    "meal_prep_notes": "Freeze in shallow single-portion containers with a little space at the top."
+  },
+  {
+    "slug": "baked-beans-on-toast",
+    "title": "Baked Beans on Toast",
+    "description": "Tomato-sauced haricot beans on thick toast.",
+    "cuisine": "British",
+    "collection_tags": [
+      "breakfast",
+      "quick-meal"
+    ],
+    "prep_minutes": 5,
+    "cook_minutes": 15,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned haricot beans",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "passata",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tomato purée",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "sweet paprika",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "light brown sugar",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "slices wholemeal bread",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "unsalted butter",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Simmer the passata, tomato purée, paprika and sugar until slightly thickened.",
+      "Stir in the beans and simmer gently until hot throughout and the sauce coats them.",
+      "Toast and butter the bread. Spoon over the hot beans just before serving."
+    ],
+    "image": {
+      "path": "images/recipes/baked-beans-on-toast.webp",
+      "alt": "Tomato sauced British baked beans spooned over thick toasted bread."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a wider pan for larger quantities so the sauce thickens in roughly the same time.",
+    "meal_prep_notes": "Store beans separately and make the toast to order."
+  },
+  {
+    "slug": "mushroom-and-leek-pie",
+    "title": "Mushroom and Leek Pie",
+    "description": "Creamy mushroom and leek filling under golden puff pastry.",
+    "cuisine": "British",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 20,
+    "cook_minutes": 35,
+    "difficulty": "medium",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "chestnut mushrooms",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Sliced"
+      },
+      {
+        "name": "leeks",
+        "quantity": {
+          "numerator": 300,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Washed and sliced"
+      },
+      {
+        "name": "puff pastry",
+        "quantity": {
+          "numerator": 320,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "unsalted butter",
+        "quantity": {
+          "numerator": 30,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "plain flour",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "milk",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "dried thyme",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "egg",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": "Beaten, for glazing"
+      }
+    ],
+    "steps": [
+      "Brown the mushrooms, then soften the leeks in the butter. Return the mushrooms, add flour and thyme and stir over heat briefly.",
+      "Gradually stir in milk and simmer until thick. Transfer the filling to a pie dish and let steam escape before adding the pastry.",
+      "Lay pastry over the filling, seal the edge, cut a steam vent and brush with beaten egg. Bake at 210°C (190°C fan) until puffed, golden and hot through."
+    ],
+    "image": {
+      "path": "images/recipes/mushroom-and-leek-pie.webp",
+      "alt": "Golden topped savoury pie with a cut serving showing creamy mushrooms and leeks."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "A wider dish keeps the pastry-to-filling ratio similar in a larger pie.",
+    "meal_prep_notes": "Prepare and chill the filling separately, then add pastry before baking."
+  },
+  {
+    "slug": "berry-and-oat-porridge",
+    "title": "Berry and Oat Porridge",
+    "description": "Creamy rolled oats with blueberries and raspberries.",
+    "cuisine": "British",
+    "collection_tags": [
+      "breakfast",
+      "quick-meal"
+    ],
+    "prep_minutes": 5,
+    "cook_minutes": 8,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "rolled oats",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "milk",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "water",
+        "quantity": {
+          "numerator": 250,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "blueberries",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "raspberries",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fine sea salt",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "pinch",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Combine the oats, milk, water and salt in a saucepan. Bring to a gentle simmer and stir often until the oats are soft.",
+      "If it thickens before the oats are tender, stir in a little more water.",
+      "Divide into bowls and top with washed blueberries and raspberries."
+    ],
+    "image": {
+      "path": "images/recipes/berry-and-oat-porridge.webp",
+      "alt": "Creamy oat porridge topped with blueberries and raspberries."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Use a deep pan because the milk foams near the boil.",
+    "meal_prep_notes": "Pack the berries separately. Add a splash of milk to loosen porridge when reheating."
+  },
+  {
+    "slug": "apple-and-blackberry-crumble",
+    "title": "Apple and Blackberry Crumble",
+    "description": "Baked apples and blackberries under a buttery oat crumble.",
+    "cuisine": "British",
+    "collection_tags": [
+      "dessert"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "difficulty": "easy",
+    "default_servings": 6,
+    "ingredients": [
+      {
+        "name": "cooking apples",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Peeled, cored and sliced"
+      },
+      {
+        "name": "blackberries",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "plain flour",
+        "quantity": {
+          "numerator": 130,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "rolled oats",
+        "quantity": {
+          "numerator": 70,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cold unsalted butter",
+        "quantity": {
+          "numerator": 100,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Cubed"
+      },
+      {
+        "name": "light brown sugar",
+        "quantity": {
+          "numerator": 85,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Toss apples and blackberries with a little of the sugar and spread in a baking dish.",
+      "Rub the butter into flour until crumbly and mix in the oats and remaining sugar. Scatter over the fruit without pressing down.",
+      "Bake at 190°C (170°C fan) until golden and bubbling at the edges, about 30–35 minutes."
+    ],
+    "image": {
+      "path": "images/recipes/apple-and-blackberry-crumble.webp",
+      "alt": "Oat crumble with baked apples and dark purple blackberries visible underneath."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until the fruit is steaming hot in the centre. Leave the topping uncovered so it can crisp.",
+    "scaling_notes": "Spread extra fruit between dishes so the topping stays crisp.",
+    "meal_prep_notes": "Keep the uncooked topping separate from the fruit until ready to bake."
+  },
+  {
+    "slug": "cajun-chicken-pasta",
+    "title": "Cajun Chicken Pasta",
+    "description": "Creamy Cajun penne with sliced chicken and sweet peppers.",
+    "cuisine": "American",
+    "collection_tags": [
+      "main-course",
+      "quick-meal",
+      "meal-prep"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified skinless chicken breast",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "penne",
+        "quantity": {
+          "numerator": 400,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "double cream",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "Cajun seasoning",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tbsp",
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "unit": "cloves",
+        "note": "Chopped"
+      },
+      {
+        "name": "bell peppers",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": "Sliced"
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "parsley",
+        "quantity": {
+          "numerator": 10,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Cook the penne until just tender and reserve some pasta water before draining.",
+      "Coat the chicken with part of the Cajun seasoning and sear in oil until cooked through. Set it aside briefly and soften the peppers and garlic in the same pan.",
+      "Add the cream and remaining seasoning. Simmer briefly, loosen with pasta water and toss through the penne. Slice the chicken and serve it over the pasta with parsley."
+    ],
+    "image": {
+      "path": "images/recipes/cajun-chicken-pasta.webp",
+      "alt": "Sliced Cajun chicken over creamy penne with red and yellow peppers."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once until steaming hot throughout. Stir in a little water to loosen the sauce and turn the chicken pieces so they heat evenly.",
+    "scaling_notes": "Use a wide pan and sear the chicken in batches before making the sauce.",
+    "meal_prep_notes": "Pack single portions with enough sauce to coat the pasta."
+  },
+  {
+    "slug": "turkey-and-black-bean-chilli",
+    "title": "Turkey and Black Bean Chilli",
+    "description": "Tomato chilli with lean turkey, black beans and smoky spices.",
+    "cuisine": "American",
+    "collection_tags": [
+      "main-course",
+      "meal-prep"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified lean turkey mince",
+        "quantity": {
+          "numerator": 500,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "tinned black beans",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, rinsed"
+      },
+      {
+        "name": "tinned chopped tomatoes",
+        "quantity": {
+          "numerator": 800,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "red pepper",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "garlic",
+        "quantity": {
+          "numerator": 12,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "chilli powder",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 2
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Soften diced onion and pepper in the oil. Add chopped garlic and spices and stir until fragrant.",
+      "Add turkey mince and break up the clumps. Brown it, then add tomatoes and beans.",
+      "Simmer uncovered, stirring occasionally, until thickened and the turkey is cooked through."
+    ],
+    "image": {
+      "path": "images/recipes/turkey-and-black-bean-chilli.webp",
+      "alt": "Thick tomato chilli with browned minced turkey and black beans."
+    },
+    "storage_notes": "Cool in shallow portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat one portion once on the hob or in the microwave until steaming hot throughout. Stir where practical for even heating.",
+    "scaling_notes": "Brown the turkey in batches and use a wide pot to reduce the sauce.",
+    "meal_prep_notes": "Portion into shallow containers and refrigerate or freeze promptly."
+  },
+  {
+    "slug": "smoky-bbq-chicken-and-sweet-potato-bowls",
+    "title": "Smoky BBQ Chicken and Sweet Potato Bowls",
+    "description": "Smoky BBQ chicken with roast sweet potatoes and lime cabbage slaw.",
+    "cuisine": "American",
+    "collection_tags": [
+      "main-course",
+      "meal-prep",
+      "high-protein"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "halal-certified skinless chicken breast",
+        "quantity": {
+          "numerator": 600,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "sweet potato",
+        "quantity": {
+          "numerator": 650,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Cut into cubes"
+      },
+      {
+        "name": "white cabbage",
+        "quantity": {
+          "numerator": 240,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Shredded"
+      },
+      {
+        "name": "BBQ sauce",
+        "quantity": {
+          "numerator": 60,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and absence of alcohol"
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "lime juice",
+        "quantity": {
+          "numerator": 25,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Toss the sweet potato with oil and paprika and roast at 220°C (200°C fan) until tender, about 25–30 minutes.",
+      "Brush the chicken with some BBQ sauce and bake on a separate tray until cooked through. Slice and coat with the remaining sauce using clean utensils.",
+      "Toss the cabbage with lime juice. Serve chicken and potatoes with the slaw."
+    ],
+    "image": {
+      "path": "images/recipes/smoky-bbq-chicken-and-sweet-potato-bowls.webp",
+      "alt": "Smoky glazed chicken breast slices, roasted sweet potato cubes and cabbage slaw."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Use extra trays to keep the sweet potato cubes in one layer.",
+    "meal_prep_notes": "Pack the slaw separately from the warmable chicken and potatoes."
+  },
+  {
+    "slug": "blueberry-oat-pancakes",
+    "title": "Blueberry Oat Pancakes",
+    "description": "Golden oat pancakes studded with blueberries.",
+    "cuisine": "American",
+    "collection_tags": [
+      "breakfast",
+      "quick-meal"
+    ],
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "rolled oats",
+        "quantity": {
+          "numerator": 160,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "baking powder",
+        "quantity": {
+          "numerator": 8,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 2,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "milk",
+        "quantity": {
+          "numerator": 220,
+          "denominator": 1
+        },
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "name": "blueberries",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 15,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Blend the oats to a coarse flour. Whisk in baking powder, eggs and milk and let stand briefly to thicken.",
+      "Fold in most of the blueberries. Pour small rounds onto a lightly oiled griddle over medium heat.",
+      "Flip when edges set and bubbles appear, then cook until the centres are set. Serve with the remaining blueberries."
+    ],
+    "image": {
+      "path": "images/recipes/blueberry-oat-pancakes.webp",
+      "alt": "Short stack of golden oat pancakes with pockets of blueberries and loose blueberries."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Defrost frozen pancakes in the fridge. Reheat once in a dry frying pan or oven until steaming hot throughout.",
+    "scaling_notes": "Cook larger quantities in batches and keep pancake size consistent.",
+    "meal_prep_notes": "Separate pancakes with baking parchment before freezing."
+  },
+  {
+    "slug": "black-bean-burgers",
+    "title": "Black Bean Burgers",
+    "description": "Pan-seared black bean patties in toasted buns with lettuce and tomato.",
+    "cuisine": "American",
+    "collection_tags": [
+      "main-course"
+    ],
+    "prep_minutes": 20,
+    "cook_minutes": 15,
+    "difficulty": "easy",
+    "default_servings": 4,
+    "ingredients": [
+      {
+        "name": "tinned black beans",
+        "quantity": {
+          "numerator": 480,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Drained weight, patted dry"
+      },
+      {
+        "name": "rolled oats",
+        "quantity": {
+          "numerator": 80,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "egg",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "onion",
+        "quantity": {
+          "numerator": 90,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Finely diced"
+      },
+      {
+        "name": "smoked paprika",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "ground cumin",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "tsp",
+        "note": null
+      },
+      {
+        "name": "vegetable oil",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "burger buns",
+        "quantity": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": "Verify halal suitability"
+      },
+      {
+        "name": "tomato",
+        "quantity": {
+          "numerator": 120,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Sliced"
+      },
+      {
+        "name": "lettuce",
+        "quantity": {
+          "numerator": 50,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Mash most of the beans, leaving some texture. Mix with oats, beaten egg, onion and spices and shape into equal patties.",
+      "Fry the patties in oil over medium heat, turning carefully, until both sides are crisp and the centres are cooked through.",
+      "Toast the buns and assemble with lettuce, tomato and the hot patties."
+    ],
+    "image": {
+      "path": "images/recipes/black-bean-burgers.webp",
+      "alt": "Black bean patty in a toasted burger bun with lettuce and sliced tomato."
+    },
+    "storage_notes": "Cool individual portions and refrigerate within 2 hours at 0–5°C. Eat within 48 hours or freeze promptly after cooling.",
+    "reheating_notes": "Reheat individual portions once in the oven until steaming hot in the centre.",
+    "scaling_notes": "Keep patty thickness consistent and pan-fry in batches.",
+    "meal_prep_notes": "Store cooked patties separately from buns and salad."
+  },
+  {
+    "slug": "classic-fudge-brownies",
+    "title": "Classic Fudge Brownies",
+    "description": "Chocolate brownies with thin crackly tops and dense, fudgy centres.",
+    "cuisine": "American",
+    "collection_tags": [
+      "dessert"
+    ],
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "difficulty": "easy",
+    "default_servings": 9,
+    "ingredients": [
+      {
+        "name": "dark chocolate",
+        "quantity": {
+          "numerator": 180,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": "Verify halal suitability and absence of alcohol-based flavouring"
+      },
+      {
+        "name": "unsalted butter",
+        "quantity": {
+          "numerator": 150,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "caster sugar",
+        "quantity": {
+          "numerator": 200,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "eggs",
+        "quantity": {
+          "numerator": 3,
+          "denominator": 1
+        },
+        "unit": null,
+        "note": null
+      },
+      {
+        "name": "plain flour",
+        "quantity": {
+          "numerator": 85,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "cocoa powder",
+        "quantity": {
+          "numerator": 20,
+          "denominator": 1
+        },
+        "unit": "g",
+        "note": null
+      },
+      {
+        "name": "fine sea salt",
+        "quantity": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "unit": "pinch",
+        "note": null
+      }
+    ],
+    "steps": [
+      "Heat the oven to 180°C (160°C fan) and line a square baking tin. Melt chocolate and butter together and let cool slightly.",
+      "Whisk eggs and sugar until thickened. Fold in the chocolate mixture, then the flour, cocoa and salt.",
+      "Bake until the edges are set and a skewer comes out with moist crumbs rather than liquid batter, about 25–30 minutes in a 20 cm square tin. Cool fully before cutting."
+    ],
+    "image": {
+      "path": "images/recipes/classic-fudge-brownies.webp",
+      "alt": "Three chocolate brownies with crackly tops and fudgy centres on a charcoal plate."
+    },
+    "storage_notes": "Cool completely before sealing in an airtight container. Freeze individually wrapped portions for longer storage.",
+    "scaling_notes": "Use more tins for a larger batch to keep the batter depth and bake time consistent.",
+    "meal_prep_notes": "Wrap cut brownies individually for portioning or freezing."
   }
 ]
