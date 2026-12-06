@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}{{ recipe.title }} | ExactaPrep{% endblock %}
+{% block main_class %}recipe-page{% endblock %}
+
+{% block content %}
+  <a class="back-link" href="{{ catalogue_url }}"><span aria-hidden="true">←</span> Back to recipes</a>
+
+  <header class="recipe-header">
+    <div class="recipe-cover">
+      <img src="{{ url_for('static', filename=recipe.image.path) }}" alt="{{ recipe.image.alt }}"
+           width="1200" height="900" fetchpriority="high">
+    </div>
+    <div class="recipe-intro">
+      <p class="recipe-kicker">{{ recipe.cuisine }}{% if 'meal-prep' in recipe.collection_tags %} <span aria-hidden="true">·</span> Meal prep{% endif %}</p>
+      <h1>{{ recipe.title }}</h1>
+      <p class="recipe-description">{{ recipe.description }}</p>
+    </div>
+    <dl class="recipe-facts">
+      <div><dt>Preparation</dt><dd>{{ recipe.prep_minutes }} min</dd></div>
+      <div><dt>Cooking</dt><dd>{{ recipe.cook_minutes }} min</dd></div>
+      <div><dt>Difficulty</dt><dd>{{ recipe.difficulty | capitalize }}</dd></div>
+    </dl>
+  </header>
+
+  <div class="recipe-body">
+    <div class="ingredient-panel">
+      <div class="servings-panel">
+        <span>Default servings</span>
+        <strong>{{ recipe.default_servings }} <small>{{ 'serving' if recipe.default_servings == 1 else 'servings' }}</small></strong>
+      </div>
+      <section aria-labelledby="ingredients-title">
+        <h2 id="ingredients-title">Ingredients</h2>
+        <ul class="ingredient-list">
+          {% for ingredient in recipe.ingredients %}
+            <li>
+              <div>
+                <span class="ingredient-name">{{ ingredient.name }}</span>
+                {% if ingredient.note %}<span class="ingredient-note">{{ ingredient.note }}</span>{% endif %}
+              </div>
+              {% if ingredient.quantity %}
+                <span class="ingredient-amount">{{ ingredient.quantity | ingredient_amount }}{% if ingredient.unit %} {{ ingredient.unit }}{% endif %}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+
+    <div class="recipe-method">
+      <section aria-labelledby="steps-title">
+        <h2 id="steps-title">Cooking instructions</h2>
+        <ol class="cooking-steps">
+          {% for step in recipe.steps %}
+            <li><span class="step-number" aria-hidden="true">{{ loop.index }}</span><p>{{ step }}</p></li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% set guide = [
+        ('Storage', recipe.storage_notes),
+        ('Reheating', recipe.reheating_notes),
+        ('Scaling', recipe.scaling_notes),
+        ('Prep ahead', recipe.meal_prep_notes),
+      ] %}
+      {% if recipe.storage_notes or recipe.reheating_notes or recipe.scaling_notes or recipe.meal_prep_notes %}
+        <section class="meal-prep-guide" aria-labelledby="meal-prep-title">
+          <h2 id="meal-prep-title">Meal Prep Guide</h2>
+          <dl>
+            {% for label, note in guide if note %}
+              <div><dt>{{ label }}</dt><dd>{{ note }}</dd></div>
+            {% endfor %}
+          </dl>
+        </section>
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

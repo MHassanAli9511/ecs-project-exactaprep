@@ -1,17 +1,126 @@
 {% extends "base.html" %}
+{% from "_recipe_card.html" import recipe_card %}
 
-{% block title %}Recipe catalogue | ExactaPrep{% endblock %}
+{% block title %}{{ "Browse recipes" if params else "Great recipes. Exact portions." }} | ExactaPrep{% endblock %}
 
 {% block content %}
-  <h1>Recipe catalogue</h1>
-  <p>Great recipes. Exact portions.</p>
-  {% for recipe in recipes %}
-    <article>
-      <h2>{{ recipe.title }}</h2>
-      <img src="{{ url_for('static', filename=recipe.image.path) }}"
-           alt="{{ recipe.image.alt }}" width="400" height="300"
-           style="max-width: 100%; height: auto" loading="lazy" decoding="async">
-      <p>{{ recipe.description }}</p>
-    </article>
-  {% endfor %}
+  {% if not params %}
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <h1 id="home-title">Great recipes.<br><span>Exact portions.</span></h1>
+        <p>Discover halal-friendly recipes from around the world, with practical notes for cooking ahead and portioning meals.</p>
+        <a class="button button-primary" href="#browse">Explore Recipes <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-media">
+        <img src="{{ url_for('static', filename=hero_recipe.image.path) }}" alt="{{ hero_recipe.image.alt }}"
+             width="1200" height="900" fetchpriority="high">
+        <figcaption><a href="{{ url_for('recipe_page', slug=hero_recipe.slug) }}">{{ hero_recipe.title }} <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+    </section>
+  {% endif %}
+
+  <section id="browse" class="browse" aria-labelledby="browse-title">
+    {% if params %}
+      <h1 id="browse-title">Browse recipes</h1>
+    {% else %}
+      <h2 id="browse-title" class="visually-hidden">Browse recipes</h2>
+    {% endif %}
+    <form class="search-form" method="get" action="{{ url_for('catalogue_page', _anchor='recipes') }}">
+      <div class="search-field">
+        <label for="recipe-search">Search recipes</label>
+        <input id="recipe-search" name="q" type="search" maxlength="120" value="{{ params.get('q', '') }}"
+               placeholder="Recipe name or ingredient">
+      </div>
+      <div class="filter-field">
+        <label for="cuisine-filter">Cuisine</label>
+        <select id="cuisine-filter" name="cuisine">
+          <option value="">All cuisines</option>
+          {% for cuisine in cuisines %}
+            <option value="{{ cuisine }}"{% if params.get('cuisine') == cuisine %} selected{% endif %}>{{ cuisine }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="collection-filter">Collection</label>
+        <select id="collection-filter" name="collection">
+          <option value="">All collections</option>
+          {% for tag, label in collections.items() %}
+            <option value="{{ tag }}"{% if params.get('collection') == tag %} selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <button class="button button-primary" type="submit">Search</button>
+    </form>
+  </section>
+
+  {% if not params %}
+    <section id="cuisines" class="browse-section" aria-labelledby="cuisines-title">
+      <h2 id="cuisines-title">Explore by cuisine</h2>
+      <ul class="cuisine-grid">
+        {% for cuisine, feature in cuisine_features %}
+          <li>
+            <a class="cuisine-tile" href="{{ url_for('catalogue_page', cuisine=cuisine, _anchor='recipes') }}">
+              <img src="{{ url_for('static', filename=feature.image.path) }}" alt="" width="1200" height="900"
+                   loading="lazy" decoding="async">
+              <span>{{ cuisine }} <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="browse-section" aria-labelledby="favourites-title">
+      <div class="section-heading">
+        <h2 id="favourites-title">Meal prep favourites</h2>
+        <a class="text-link" href="{{ url_for('catalogue_page', collection='meal-prep', _anchor='recipes') }}">View all meal prep recipes <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="recipe-grid featured-grid">
+        {% for recipe in favourites %}
+          {{ recipe_card(recipe, {}) }}
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="browse-section" aria-labelledby="collections-title">
+      <h2 id="collections-title">Recipe collections</h2>
+      <ul class="collection-list">
+        {% for tag, label in collections.items() %}
+          <li><a href="{{ url_for('catalogue_page', collection=tag, _anchor='recipes') }}">{{ label }} <span aria-hidden="true">↗</span></a></li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+
+  <section id="recipes" class="browse-section results" aria-labelledby="recipes-title">
+    <div class="section-heading">
+      <h2 id="recipes-title">{{ 'Search results' if params else 'All recipes' }}</h2>
+      <div class="result-tools">
+        <p class="result-count">{{ recipes | length }}{% if params %} of {{ catalogue_size }}{% endif %} {{ 'recipe' if catalogue_size == 1 else 'recipes' }}</p>
+        <a class="text-link" href="#browse">Search and filter</a>
+      </div>
+    </div>
+    {% if params %}
+      <div class="active-filters">
+        <ul aria-label="Active search and filters">
+          {% if params.q %}<li>Search <strong>{{ params.q }}</strong></li>{% endif %}
+          {% if params.cuisine %}<li>Cuisine <strong>{{ params.cuisine }}</strong></li>{% endif %}
+          {% if params.collection %}<li>Collection <strong>{{ collections[params.collection] }}</strong></li>{% endif %}
+        </ul>
+        <a class="text-link" href="{{ url_for('catalogue_page', _anchor='recipes') }}">Clear all filters</a>
+      </div>
+    {% endif %}
+    {% if recipes %}
+      <div class="recipe-grid">
+        {% for recipe in recipes %}
+          {{ recipe_card(recipe, params) }}
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="empty-state">
+        <h3>No recipes match</h3>
+        <p>Try a different recipe name or ingredient, or broaden your filters.</p>
+        <a class="button button-outline" href="{{ url_for('catalogue_page', _anchor='recipes') }}">Browse all recipes</a>
+      </div>
+    {% endif %}
+  </section>
 {% endblock %}

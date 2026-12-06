@@ -48,6 +48,13 @@ python -m pytest -q
 
 The tests use Flask's test client to check catalogue rendering, local WebP delivery and the exact health response. Catalogue validation tests also check the recipe schema and coverage. The catalogue test changes the working directory before creating the app to verify that data and templates are located relative to the application file.
 
+## Verify the cookbook interface
+
+- Open `http://127.0.0.1:5000/` and use **Explore Recipes**. The unfiltered catalogue contains 54 recipes.
+- Search for `PeNnE` with **American** and **Meal prep** selected. Open Cajun Chicken Pasta and use **Back to recipes** to return with those selections. Use **Clear all filters** to restore the full catalogue.
+- On Cajun Chicken Pasta, check the default servings, ingredient quantities, numbered instructions and all four Meal Prep Guide headings. On Lemon and Herb Chickpea Salad, check that ingredient fractions and unmeasured notes appear and that the guide omits reheating.
+- Visit `/recipes/unknown-recipe` to check the HTTP 404 page. At a narrow viewport width, tab through the navigation, form and cards and check that content and focus indicators stay visible.
+
 ## Catalogue data and editorial sources
 
 Each entry in `data/recipes.json` stores measured ingredients as an exact numerator and denominator, plus the original unit and any preparation note. Unmeasured amounts use a null quantity and a display note. Optional storage, reheating, scaling and prep-ahead fields are available for the future recipe pages.

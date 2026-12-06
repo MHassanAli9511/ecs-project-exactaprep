@@ -132,3 +132,19 @@ def validate_catalogue(recipes: list, credits: dict, static_dir: Path) -> None:
 
     if credits.keys() != seen_slugs:
         raise ValueError("Image provenance contains slugs outside the catalogue")
+
+def filter_recipes(
+    recipes: list[dict], q: str = "", cuisine: str = "", collection: str = "",
+) -> list[dict]:
+    query = q.casefold()
+    return [
+        recipe
+        for recipe in recipes
+        if (not cuisine or recipe["cuisine"] == cuisine)
+        and (not collection or collection in recipe["collection_tags"])
+        and (
+            not query
+            or query in recipe["title"].casefold()
+            or any(query in ingredient["name"].casefold() for ingredient in recipe["ingredients"])
+        )
+    ]

@@ -1,0 +1,15 @@
+{% macro recipe_card(recipe, params) %}
+<article class="recipe-card" data-recipe-slug="{{ recipe.slug }}">
+  <img class="recipe-card-photo" src="{{ url_for('static', filename=recipe.image.path) }}"
+       alt="{{ recipe.image.alt }}" width="1200" height="900" loading="lazy" decoding="async">
+  <div class="recipe-card-body">
+    <p class="card-cuisine">{{ recipe.cuisine }}</p>
+    <h3><a href="{{ url_for('recipe_page', slug=recipe.slug, **params) }}">{{ recipe.title }}</a></h3>
+    <ul class="card-facts" aria-label="Recipe information">
+      <li>{{ recipe.prep_minutes + recipe.cook_minutes }} min</li>
+      <li>{{ recipe.difficulty | capitalize }}</li>
+      <li>{{ recipe.default_servings }} servings</li>
+    </ul>
+  </div>
+</article>
+{% endmacro %}
