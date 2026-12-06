@@ -5,7 +5,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
-from app import APP_ROOT, create_app, format_amount
+from app import APP_ROOT, create_app
 
 
 @pytest.fixture
@@ -114,14 +114,15 @@ def test_all_recipe_slugs_have_dedicated_pages(client):
 def test_detail_has_recipe_metadata_instructions_and_meal_prep_guide(client):
     html = client.get("/recipes/cajun-chicken-pasta").get_data(as_text=True)
     for text in (
-        "Preparation", "Cooking", "10 min", "20 min", "Easy", "Default servings",
+        "Preparation", "Cooking", "10 min", "20 min", "Easy", "Current servings", "Recipe default: 4",
         "600 g", "Chopped", "Verify halal suitability", "Cooking instructions",
         "Meal Prep Guide", "Storage", "Reheating", "Scaling", "Prep ahead",
     ):
         assert text in html
     assert '<ol class="cooking-steps"' in html
-    assert 'type="checkbox"' not in html
-    assert "Custom servings" not in html
+    assert 'type="checkbox"' in html
+    assert "Custom servings" in html
+    assert 'href="#scaling-notes"' in html
 
 
 def test_detail_preserves_fraction_and_unmeasured_note_and_omits_missing_guide_field(client):
@@ -129,8 +130,6 @@ def test_detail_preserves_fraction_and_unmeasured_note_and_omits_missing_guide_f
     assert "1/2 tsp" in html
     assert "To taste" in html
     assert "<dt>Reheating</dt>" not in html
-    assert format_amount({"numerator": 3, "denominator": 2}) == "1 1/2"
-    assert format_amount({"numerator": 16, "denominator": 8}) == "2"
 
 
 @pytest.mark.parametrize("path", ["/recipes/unknown-recipe", "/unknown-page"])

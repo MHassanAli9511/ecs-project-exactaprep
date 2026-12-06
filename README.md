@@ -55,6 +55,23 @@ The tests use Flask's test client to check catalogue rendering, local WebP deliv
 - On Cajun Chicken Pasta, check the default servings, ingredient quantities, numbered instructions and all four Meal Prep Guide headings. On Lemon and Herb Chickpea Salad, check that ingredient fractions and unmeasured notes appear and that the guide omits reheating.
 - Visit `/recipes/unknown-recipe` to check the HTTP 404 page. At a narrow viewport width, tab through the navigation, form and cards and check that content and focus indicators stay visible.
 
+## Verify the portion calculator
+
+1. Open `/recipes/lemon-and-herb-chickpea-salad`. The calculator starts at the recipe default of four servings. Check an ingredient, open **Custom servings**, and enter **6**. Choose **Apply servings**.
+2. Check that chickpeas change from **480 g** to **720 g**, cumin from **1/2 tsp** to **3/4 tsp**, and salt still reads **To taste**. Check that the default remains four and the cooking times and Meal Prep Guide are still available.
+3. Choose **Copy ingredient list**, then paste into a text editor to check the quantities and notes. Choose **Reset to default servings** to restore the initial counts and amounts. The ingredient checkbox should stay checked throughout.
+4. Use the keyboard to open the dialog, tab through its controls and cancel with Escape. Submit an invalid value such as `2.5` and check the error. Switch the browser network panel to Offline while the page is open and try a valid count. The previous quantities should remain visible. Cancel and reset while offline to check that reset is local.
+
+To inspect the exact API response and error responses from a second terminal:
+
+```bash
+curl -i 'http://127.0.0.1:5000/api/recipes/lemon-and-herb-chickpea-salad/ingredients?servings=6'
+curl -i 'http://127.0.0.1:5000/api/recipes/lemon-and-herb-chickpea-salad/ingredients?servings=51'
+curl -i 'http://127.0.0.1:5000/api/recipes/unknown-recipe/ingredients?servings=6'
+```
+
+Expect HTTP 200, 400 and 404 respectively. The 200 response preserves each exact fraction separately from the formatted display amount. A quantity with no numeric measure has a null quantity and display amount.
+
 ## Catalogue data and editorial sources
 
 Each entry in `data/recipes.json` stores measured ingredients as an exact numerator and denominator, plus the original unit and any preparation note. Unmeasured amounts use a null quantity and a display note. Optional storage, reheating, scaling and prep-ahead fields are available for the future recipe pages.

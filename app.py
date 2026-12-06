@@ -1,9 +1,11 @@
-from fractions import Fraction
 from pathlib import Path
 
 from flask import Flask, abort, render_template, request, url_for
 
 from catalogue import CUISINES, filter_recipes, load_catalogue
+from portions import (
+    MAX_SERVINGS, MIN_SERVINGS, display_ingredient_amount, parse_servings, scale_ingredients,
+)
 
 APP_ROOT = Path(__file__).resolve().parent
 COLLECTIONS = {
@@ -42,20 +44,9 @@ def catalogue_params() -> dict[str, str]:
     }
 
 
-def format_amount(quantity: dict | None) -> str:
-    if quantity is None:
-        return ""
-    amount = Fraction(quantity["numerator"], quantity["denominator"])
-    whole, remainder = divmod(amount.numerator, amount.denominator)
-    if remainder == 0:
-        return str(whole)
-    fraction = f"{remainder}/{amount.denominator}"
-    return f"{whole} {fraction}" if whole else fraction
-
-
 def create_app() -> Flask:
     app = Flask(__name__, template_folder=str(APP_ROOT / "templates"))
-    app.add_template_filter(format_amount, "ingredient_amount")
+    app.add_template_filter(display_ingredient_amount, "ingredient_display_amount")
 
     recipes = load_catalogue(APP_ROOT / "data", APP_ROOT / "static")
     recipes_by_slug = {recipe["slug"]: recipe for recipe in recipes}
@@ -90,8 +81,32 @@ def create_app() -> Flask:
         return render_template(
             "recipe.html",
             recipe=recipe,
+            min_servings=MIN_SERVINGS,
+            max_servings=MAX_SERVINGS,
             catalogue_url=url_for("catalogue_page", _anchor="recipes", **catalogue_params()),
         )
+
+    @app.get("/api/recipes/<slug>/ingredients")
+    def recipe_ingredients(slug):
+        recipe = recipes_by_slug.get(slug)
+        if recipe is None:
+            return {"error": {
+                "code": "recipe_not_found",
+                "message": "Recipe not found.",
+            }}, 404
+
+        servings = parse_servings(request.args.getlist("servings"))
+        if servings is None:
+            return {"error": {
+                "code": "invalid_servings",
+                "message": f"Enter a whole number from {MIN_SERVINGS} to {MAX_SERVINGS}.",
+            }}, 400
+
+        return {
+            "servings": servings,
+            "default_servings": recipe["default_servings"],
+            "ingredients": scale_ingredients(recipe, servings),
+        }
 
     @app.errorhandler(404)
     def page_not_found(error):

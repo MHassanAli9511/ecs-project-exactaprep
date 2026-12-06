@@ -2,6 +2,7 @@
 
 {% block title %}{{ recipe.title }} | ExactaPrep{% endblock %}
 {% block main_class %}recipe-page{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/portions.js') }}" defer></script>{% endblock %}
 
 {% block content %}
   <a class="back-link" href="{{ catalogue_url }}"><span aria-hidden="true">←</span> Back to recipes</a>
@@ -24,27 +25,68 @@
   </header>
 
   <div class="recipe-body">
-    <div class="ingredient-panel">
-      <div class="servings-panel">
-        <span>Default servings</span>
-        <strong>{{ recipe.default_servings }} <small>{{ 'serving' if recipe.default_servings == 1 else 'servings' }}</small></strong>
-      </div>
+    <div class="ingredient-panel" data-portion-calculator
+         data-endpoint="{{ url_for('recipe_ingredients', slug=recipe.slug) }}"
+         data-default-servings="{{ recipe.default_servings }}">
+      <section class="servings-panel" aria-labelledby="portions-title">
+        <div class="portion-heading">
+          <h2 id="portions-title">Portion calculator</h2>
+          <p>Cooking times may stay the same, and larger batches may need bigger cookware.
+            {% if recipe.scaling_notes %}<a class="portion-link" href="#scaling-notes">See scaling notes</a>{% endif %}
+          </p>
+        </div>
+        <div class="portion-controls">
+          <div class="portion-count">
+            <span>Current servings</span>
+            <strong data-current-servings>{{ recipe.default_servings }}</strong>
+            <span>Recipe default: {{ recipe.default_servings }}</span>
+          </div>
+          <button type="button" class="button button-primary" data-custom-servings hidden>Custom servings</button>
+        </div>
+      </section>
+      <p class="portion-status" role="status" aria-live="polite" aria-atomic="true" data-portion-status></p>
       <section aria-labelledby="ingredients-title">
         <h2 id="ingredients-title">Ingredients</h2>
         <ul class="ingredient-list">
           {% for ingredient in recipe.ingredients %}
-            <li>
-              <div>
+            {% set index = loop.index0 %}
+            {% set amount_id = 'ingredient-amount-' ~ index %}
+            {% set note_id = 'ingredient-note-' ~ index %}
+            <li data-ingredient-index="{{ index }}" data-unit="{{ ingredient.unit or '' }}">
+              <label class="ingredient-check">
+                <input type="checkbox"{% if ingredient.quantity or ingredient.note %} aria-describedby="{% if ingredient.quantity %}{{ amount_id }}{% endif %}{% if ingredient.quantity and ingredient.note %} {% endif %}{% if ingredient.note %}{{ note_id }}{% endif %}"{% endif %}>
                 <span class="ingredient-name">{{ ingredient.name }}</span>
-                {% if ingredient.note %}<span class="ingredient-note">{{ ingredient.note }}</span>{% endif %}
-              </div>
-              {% if ingredient.quantity %}
-                <span class="ingredient-amount">{{ ingredient.quantity | ingredient_amount }}{% if ingredient.unit %} {{ ingredient.unit }}{% endif %}</span>
-              {% endif %}
+              </label>
+              <span class="ingredient-amount" id="{{ amount_id }}">{% if ingredient.quantity %}{{ ingredient.quantity | ingredient_display_amount(ingredient.unit) }}{% endif %}</span>
+              {% if ingredient.note %}<span class="ingredient-note" id="{{ note_id }}">{{ ingredient.note }}</span>{% endif %}
             </li>
           {% endfor %}
         </ul>
+        <div class="ingredient-actions" data-ingredient-actions hidden>
+          <button type="button" class="button button-outline" data-copy-ingredients>Copy ingredient list</button>
+          <button type="button" class="button button-outline" data-reset-servings>Reset to default servings</button>
+        </div>
+        <div class="copy-fallback" data-copy-fallback hidden>
+          <label for="copy-ingredient-text">Select and copy these ingredients</label>
+          <textarea id="copy-ingredient-text" rows="5" readonly></textarea>
+        </div>
+        <p class="portion-status" role="status" aria-live="polite" aria-atomic="true" data-copy-status></p>
       </section>
+      <dialog class="servings-dialog" aria-labelledby="custom-servings-title" data-servings-dialog>
+        <form data-servings-form novalidate>
+          <h2 id="custom-servings-title">Custom servings</h2>
+          <label for="desired-servings">Desired servings</label>
+          <input id="desired-servings" name="servings" type="text" inputmode="numeric" autocomplete="off"
+                 aria-describedby="servings-hint servings-error" required autofocus>
+          <p id="servings-hint">Enter a whole number from {{ min_servings }} to {{ max_servings }}.</p>
+          <p id="servings-error" class="servings-error" role="alert" data-servings-error></p>
+          <p class="portion-status" role="status" aria-live="polite" aria-atomic="true" data-dialog-status></p>
+          <div class="dialog-actions">
+            <button type="button" class="button button-outline" data-cancel-servings>Cancel</button>
+            <button type="submit" class="button button-primary" data-apply-servings>Apply servings</button>
+          </div>
+        </form>
+      </dialog>
     </div>
 
     <div class="recipe-method">
@@ -67,7 +109,7 @@
           <h2 id="meal-prep-title">Meal Prep Guide</h2>
           <dl>
             {% for label, note in guide if note %}
-              <div><dt>{{ label }}</dt><dd>{{ note }}</dd></div>
+              <div{% if label == "Scaling" %} id="scaling-notes"{% endif %}><dt>{{ label }}</dt><dd>{{ note }}</dd></div>
             {% endfor %}
           </dl>
         </section>
