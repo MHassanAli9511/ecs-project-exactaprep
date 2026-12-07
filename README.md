@@ -2,79 +2,155 @@
 
 **Great recipes. Exact portions.**
 
-ExactaPrep is a digital cookbook and meal prep companion. The application serves 54 recipes across nine cuisines and a health endpoint.
+ExactaPrep is a digital cookbook and meal prep companion with 54 halal-friendly recipes across nine cuisines. Search by title or ingredient, filter by cuisine or collection, and scale a recipe for 1–50 servings. Each recipe includes a photo, an ingredient checklist, cooking instructions and its available Meal Prep Guide notes.
 
-## Local setup
+## Stack and architecture
 
-Run these commands from the project root in Ubuntu or WSL. Use Python 3.12 with virtual environment support. On Ubuntu, if creating the virtual environment reports that `ensurepip` is unavailable, install the `python3.12-venv` system package first.
+Python 3.12 and Flask load the bundled JSON catalogue and validate its recipe and image data when the app starts. Jinja renders the catalogue and recipe pages. CSS handles the responsive layout, and plain JavaScript manages custom servings and the ingredient checklist interface. Gunicorn runs the same Flask application factory in production. pytest verifies the application, catalogue data and API.
+
+The browser sends search filters in the URL and requests scaled ingredients through a same-origin GET endpoint. Python uses exact fractions and formats quantities for display. The browser keeps serving and checklist selections on the open page. Each Gunicorn instance can serve the same requests from its own copy of the release, with no database, application credentials, session store or sticky routing.
+
+| Path | Purpose |
+|---|---|
+| `app.py` | Flask factory, page routes, ingredient API and health endpoint. |
+| `catalogue.py`, `portions.py` | Catalogue validation and filtering, plus exact ingredient scaling and formatting. |
+| `data/recipes.json`, `data/image-credits.json` | Recipe data and image provenance. Both are validated at startup. |
+| `templates/`, `static/` | Jinja templates, CSS, JavaScript and 54 local WebP photos. |
+| `requirements.txt` | Runtime package pins. |
+| `requirements-dev.txt`, `tests/` | Development package pins and pytest suite. |
+| `PLAN.md`, `AGENTS.md`, `design/references/` | Project guidance and visual references. |
+
+## Local development
+
+Run from the project root on Linux or Ubuntu in WSL. Use Python 3.12 with pip and virtual environment support. If Ubuntu reports that `ensurepip` is missing, install the distro's `python3.12-venv` package before creating the environment.
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
-```
-
-`requirements.txt` contains the runtime packages. `requirements-dev.txt` includes those packages and adds the test tools. Both files pin versions for Python 3.12 on Linux.
-
-## Start the application
-
-```bash
+python -m pip check
+python -m pytest -q
 python -m flask --app 'app:create_app()' run
 ```
 
-Open `http://127.0.0.1:5000/` to see the catalogue. In a second terminal, check the health endpoint:
+Open `http://127.0.0.1:5000/`. The tests exercise catalogue validation, all recipe routes, image delivery, search, filtering, exact scaling and the health contract.
 
-```bash
-curl -i http://127.0.0.1:5000/health
-```
+To review the browser flows independently:
 
-Expect HTTP 200, `Content-Type: application/json` and the body `{"status":"ok"}`.
+1. Use **Explore Recipes** and confirm 54 unfiltered results. Search for `PeNnE` with **American** and **Meal prep** selected. Open Cajun Chicken Pasta, review its guide and use **Back to recipes** to confirm the filters are restored. Clear the filters and test a query with no matches.
+2. Open `/recipes/lemon-and-herb-chickpea-salad`. Check an ingredient and use **Custom servings** to apply **6**. Chickpeas should change from **480 g** to **720 g**, cumin from **1/2 tsp** to **3/4 tsp**, and salt should still read **To taste**. The recipe default remains four. Check that **See scaling notes** takes you to the guide.
+3. Copy and paste the ingredient list, then reset the portions. The list should contain all current quantities and notes. Reset should restore the default quantities while keeping the checkbox selected.
+4. Use the keyboard to open and tab through the dialog, then press Escape to dismiss it. Submit `2.5` to check validation. After loading the page, select **Offline** in the browser Network panel and apply a valid count. The displayed quantities should survive the failure and reset should still work.
+5. Use a narrow browser viewport to check the recipe, dialog and catalogue. Visit `/recipes/unknown-recipe` for the branded 404.
 
-To run the same application factory with Gunicorn from the activated environment:
+## API and health
 
-```bash
-gunicorn --bind 127.0.0.1:8000 'app:create_app()'
-```
-
-Open `http://127.0.0.1:8000/` and run `curl -i http://127.0.0.1:8000/health` to repeat the checks.
-
-## Run the tests
-
-With the virtual environment active, run from the project root:
-
-```bash
-python -m pytest -q
-```
-
-The tests use Flask's test client to check catalogue rendering, local WebP delivery and the exact health response. Catalogue validation tests also check the recipe schema and coverage. The catalogue test changes the working directory before creating the app to verify that data and templates are located relative to the application file.
-
-## Verify the cookbook interface
-
-- Open `http://127.0.0.1:5000/` and use **Explore Recipes**. The unfiltered catalogue contains 54 recipes.
-- Search for `PeNnE` with **American** and **Meal prep** selected. Open Cajun Chicken Pasta and use **Back to recipes** to return with those selections. Use **Clear all filters** to restore the full catalogue.
-- On Cajun Chicken Pasta, check the default servings, ingredient quantities, numbered instructions and all four Meal Prep Guide headings. On Lemon and Herb Chickpea Salad, check that ingredient fractions and unmeasured notes appear and that the guide omits reheating.
-- Visit `/recipes/unknown-recipe` to check the HTTP 404 page. At a narrow viewport width, tab through the navigation, form and cards and check that content and focus indicators stay visible.
-
-## Verify the portion calculator
-
-1. Open `/recipes/lemon-and-herb-chickpea-salad`. The calculator starts at the recipe default of four servings. Check an ingredient, open **Custom servings**, and enter **6**. Choose **Apply servings**.
-2. Check that chickpeas change from **480 g** to **720 g**, cumin from **1/2 tsp** to **3/4 tsp**, and salt still reads **To taste**. Check that the default remains four and the cooking times and Meal Prep Guide are still available.
-3. Choose **Copy ingredient list**, then paste into a text editor to check the quantities and notes. Choose **Reset to default servings** to restore the initial counts and amounts. The ingredient checkbox should stay checked throughout.
-4. Use the keyboard to open the dialog, tab through its controls and cancel with Escape. Submit an invalid value such as `2.5` and check the error. Switch the browser network panel to Offline while the page is open and try a valid count. The previous quantities should remain visible. Cancel and reset while offline to check that reset is local.
-
-To inspect the exact API response and error responses from a second terminal:
+| Request | Contract |
+|---|---|
+| `GET /api/recipes/<slug>/ingredients?servings=<count>` | `200` JSON with `servings`, `default_servings` and the ordered `ingredients` list. Each ingredient has its `index`, `name`, exact `quantity` as a numerator and denominator, `display_amount`, `unit` and `note`. Unmeasured ingredients use null for both amounts. |
+| Invalid or missing serving count | `400` JSON error with code `invalid_servings`. Supply one integer from 1 to 50. |
+| Unknown recipe slug in the API | `404` JSON error with code `recipe_not_found`. |
+| `GET /health` | `200`, `Content-Type: application/json`, and the exact response body `{"status":"ok"}`. The factory validates the catalogue before serving requests. |
 
 ```bash
 curl -i 'http://127.0.0.1:5000/api/recipes/lemon-and-herb-chickpea-salad/ingredients?servings=6'
 curl -i 'http://127.0.0.1:5000/api/recipes/lemon-and-herb-chickpea-salad/ingredients?servings=51'
 curl -i 'http://127.0.0.1:5000/api/recipes/unknown-recipe/ingredients?servings=6'
+curl -i 'http://127.0.0.1:5000/health'
 ```
 
-Expect HTTP 200, 400 and 404 respectively. The 200 response preserves each exact fraction separately from the formatted display amount. A quantity with no numeric measure has a null quantity and display amount.
+## Production startup
+
+Use a fresh Linux Python 3.12 environment with only `requirements.txt` installed. The tested runtime pins are Flask 3.1.3, Gunicorn 27.0.1, Jinja2 3.1.6, Werkzeug 3.1.9, MarkupSafe 3.0.4, Click 8.5.1, Blinker 1.9.0 and itsdangerous 2.2.0.
+
+```bash
+runtime_dir=$(mktemp -d)
+python3.12 -m venv "$runtime_dir/venv"
+source "$runtime_dir/venv/bin/activate"
+python -m pip install -r requirements.txt
+python -m pip check
+
+FLASK_DEBUG=0 PYTHONDONTWRITEBYTECODE=1 python -m gunicorn \
+  --bind 0.0.0.0:8000 \
+  --workers 1 --worker-class sync \
+  --access-logfile - --error-logfile - \
+  --worker-tmp-dir /tmp --no-control-socket \
+  'app:create_app()'
+```
+
+From another terminal, check the catalogue, a representative recipe, the API and the exact health response:
+
+```bash
+curl -fsS -o /dev/null 'http://127.0.0.1:8000/'
+curl -fsS -o /dev/null 'http://127.0.0.1:8000/recipes/cajun-chicken-pasta'
+curl -fsS 'http://127.0.0.1:8000/api/recipes/cajun-chicken-pasta/ingredients?servings=6'
+curl -i 'http://127.0.0.1:8000/health'
+```
+
+`0.0.0.0` binds to all IPv4 interfaces. Use `127.0.0.1` for a loopback-only local run. Run from the directory containing `app.py` so Gunicorn can import it. The application locates its data and templates relative to that file.
+
+Gunicorn access logs go to stdout. Gunicorn and Flask application logs go to stderr in the tested configuration. Keep the process in the foreground so the container runtime can collect both streams for future ECS logging. The default access log can include catalogue search terms in request URLs. Consider path-only access logging if the deployment should omit those terms. See [Gunicorn settings](https://gunicorn.org/reference/settings/).
+
+### Runtime inventory for containerisation
+
+- Use Linux and Python 3.12. Install the runtime pins from `requirements.txt`. If copying a virtual environment from a build stage, keep its absolute path and use compatible Python, architecture and system libraries in both stages.
+- Copy `app.py`, `catalogue.py`, `portions.py`, both JSON files in `data/`, all files in `templates/`, and the CSS, JavaScript and recipe photos under `static/`. Keep the directory layout intact. The image provenance file is required for catalogue validation.
+- Run as an unprivileged user. The application tree needs read access. Gunicorn needs a writable temporary directory for worker heartbeat files. The example uses `/tmp` and disables the optional control socket, so it does not depend on a login user's runtime directory.
+- Keep `requirements-dev.txt`, `tests/`, design references, local virtual environments, caches and Git metadata outside the runtime image. Photo optimisation tools and audit tools are only needed for verification work.
+- Match the container listener, task port and target group port. Use `GET /health` for health checks. Run the same application build and catalogue on each instance behind the load balancer. Each instance can handle the next page or API request independently.
+- The one-worker configuration is the measured local baseline. Choose worker count and task CPU and memory using deployment measurements under your expected traffic. Direct clipboard access requires a secure browser context. The app offers manual copying when clipboard access is unavailable.
+
+## Phase 5 verification record
+
+Verified in Ubuntu under WSL with Python 3.12.3 and Gunicorn 27.0.1. Separate fresh environments installed the runtime and development pins. Both passed `pip check`. The full suite passed **64 tests**. This WSL installation lacked bundled `ensurepip`, so the verification environments used the PyPA pip zipapp to install the same pins.
+
+| Check | Result |
+|---|---|
+| Recipe routes, guides and photos | All 54 pages and their matching WebP files were served by Gunicorn. Optional guide sections matched the data, and Edge decoded all 54 photos. |
+| Catalogue and portion flows | All nine cuisine and six collection filters were checked against the data. Search, navigation, API boundaries and errors, exact scaling, clipboard and fallback, checklist, offline reset and malformed or stale responses passed. |
+| Browser and accessibility | Edge passed at 1440, 768, 390 and 320 px. Keyboard focus, Escape dismissal, visible modal bounds and the live status role were checked. |
+| Runtime and logging | Two independent Gunicorn instances returned byte-identical catalogue, recipe, API and health responses without a session cookie. The application ran as UID 1000 from a read-only application tree. The exact startup command ran on port 8000 with debug and reload disabled. An isolated Flask log probe confirmed stdout for access logs and stderr for application logs. |
+| Secret scan | Gitleaks 8.30.1 reported zero findings on the 81-file tracked snapshot and the five commits reachable through local Git refs. |
+| Dependency vulnerabilities | pip-audit 2.10.1 reported zero known vulnerabilities and zero skipped packages for eight runtime pins and five development-only pins through both PyPI and OSV. No dependency remediation was identified by those feeds. |
+
+The application review checked input bounds, allowlisted filters, recipe lookup, Jinja escaping, same-origin API calls, safe text updates and the absence of request-controlled file paths. No application vulnerability was confirmed in that review. Query strings in default Gunicorn access logs remain a deployment privacy consideration.
+
+To repeat the dependency audit with pip-audit installed in a separate environment, run each command and repeat with `-s osv` to check the second feed:
+
+```bash
+pip-audit --no-deps --disable-pip -s pypi -r requirements.txt
+pip-audit --no-deps --disable-pip -s pypi -r requirements-dev.txt
+gitleaks git --redact=100 --log-opts=--all .
+snapshot_dir=$(mktemp -d)
+git archive HEAD | tar -xf - -C "$snapshot_dir"
+gitleaks dir --redact=100 "$snapshot_dir"
+```
+
+Run the snapshot scan from a clean checkout so HEAD represents the tracked tree. The two manifests were checked separately so the directly listed development-only pins and the runtime pins were both covered. These are point-in-time checks. Audit the actual base image and recheck Python advisories when building the image.
+
+### Startup and memory observations
+
+Two starts took **0.128 s** and **0.130 s** from spawning Gunicorn to the first exact healthy response, polling on local loopback at roughly 10 ms intervals. These timings cover an already installed environment and local startup.
+
+Each instance used one synchronous worker. Linux `/proc/<pid>/smaps_rollup` was read for the primary instance's master and worker while the second instance was running. Measurements are aggregates for the primary instance only.
+
+| Snapshot | Combined PSS | Combined RSS |
+|---|---:|---:|
+| After the first health request | 31.4 MiB | 54.2 MiB |
+| After serial requests across the catalogue, pages, photos and API | 33.0 MiB | 55.6 MiB |
+
+PSS allocates each process its share of shared memory pages. Summed RSS can count shared pages more than once. To inspect a running instance, run `pgrep -af gunicorn` to locate the master, use `pgrep -P <master-pid>` to find the worker, and run `awk '/^(Rss|Pss):/ {print}' /proc/<pid>/smaps_rollup` for each. These WSL snapshots are observations under light local traffic. Peak and deployment resource usage still need measurement.
+
+### Known limitations
+
+- Serving and checklist selections live on the current page. Small display approximations are labelled and the API retains the exact fractions. Cooking times and cookware should be reviewed separately when scaling.
+- Browser verification used Edge and simulated viewport sizes. A physical mobile device and a screen-reader session remain unverified.
+- Verification covered the Python packages and application behaviour. Container base image contents, container startup, ECS, load balancing, production TLS and capacity under load remain for the deployment stages.
+- The catalogue is editorially reviewed. See the notes below for the food preparation and nutrition evidence used.
 
 ## Catalogue data and editorial sources
 
-Each entry in `data/recipes.json` stores measured ingredients as an exact numerator and denominator, plus the original unit and any preparation note. Unmeasured amounts use a null quantity and a display note. Optional storage, reheating, scaling and prep-ahead fields are available for the future recipe pages.
+Each entry in `data/recipes.json` stores measured ingredients as an exact numerator and denominator, plus the original unit and any preparation note. Unmeasured amounts use a null quantity and a display note. Optional storage, reheating, scaling and prep-ahead fields appear in the Meal Prep Guide when present.
 
 The recipe text has had an editorial review. The recipes have not been kitchen-tested. Meat and poultry entries specify halal-certified products. Check the notes for packaged foods whose ingredients or processing can vary.
 
