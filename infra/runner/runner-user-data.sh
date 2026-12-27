@@ -63,6 +63,7 @@ runuser -u runner -- ./config.sh \
     --url https://github.com/MHassanAli9511/ecs-project-exactaprep \
     --token "$RUNNER_TOKEN" \
     --name "exactaprep-runner" \
+    --replace \
     --labels "self-hosted,ecs-deploy" \
     --work "_work" \
     --unattended
