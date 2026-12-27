@@ -1,5 +1,6 @@
 # IAM role and policy for GitHub Actions to access ECR repository exactaprep
 resource "aws_iam_role" "ep_gh_ecr_role" {
+  name = "ep_gh_ecr_role"
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
@@ -21,6 +22,7 @@ resource "aws_iam_role" "ep_gh_ecr_role" {
 }
 
 resource "aws_iam_role_policy" "ep_gh_ecr_role_policy" {
+  name = "ep_gh_ecr_role_policy"
   role = aws_iam_role.ep_gh_ecr_role.id
   policy = jsonencode({
     Version = "2012-10-17"
@@ -50,6 +52,7 @@ resource "aws_iam_role_policy" "ep_gh_ecr_role_policy" {
 
 # IAM role and policy for GitHub Actions to access ECS dev environment
 resource "aws_iam_role" "ep_gh_dev_role" {
+  name = "ep_gh_dev_role"
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
@@ -71,6 +74,7 @@ resource "aws_iam_role" "ep_gh_dev_role" {
 }
 
 resource "aws_iam_role_policy" "ep_gh_dev_role_policy" {
+  name = "ep_gh_dev_role_policy"
   role = aws_iam_role.ep_gh_dev_role.id
   policy = jsonencode({
     Version = "2012-10-17"
@@ -117,6 +121,7 @@ resource "aws_iam_role_policy" "ep_gh_dev_role_policy" {
 # IAM role and policy for GitHub Actions to access ECS prod environment
 
 resource "aws_iam_role" "ep_gh_prod_role" {
+  name = "ep_gh_prod_role"
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
@@ -138,6 +143,7 @@ resource "aws_iam_role" "ep_gh_prod_role" {
 }
 
 resource "aws_iam_role_policy" "ep_gh_prod_role_policy" {
+  name = "ep_gh_prod_role_policy"
   role = aws_iam_role.ep_gh_prod_role.id
   policy = jsonencode({
     Version = "2012-10-17"
