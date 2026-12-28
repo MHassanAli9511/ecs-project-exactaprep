@@ -31,10 +31,20 @@ jobs:
       - name: Run-tests
         run: python -m pytest
 
+      - name: Authenticate to Docker Hardened Images
+        uses: docker/login-action@v4
+        with:
+           registry: dhi.io
+           username: ${{ secrets.DOCKER_USERNAME }}
+           password: ${{ secrets.DOCKER_TOKEN }}
+
+      - name: Docker-buildx
+        uses: docker/setup-buildx-action@v4
+
       - name: Build-docker-image
         run: |
           echo "Building Docker image..."
-          docker build -t exactaprep:${{ github.sha }} .
+          docker buildx build --load -t exactaprep:${{ github.sha }} .
 
       - name: Scan-docker-image-with-Grype
         run: |
