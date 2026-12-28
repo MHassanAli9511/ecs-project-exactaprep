@@ -1,6 +1,6 @@
 # CI Pipeline
 
-name: exactaprep-ci-cd
+name: exactaprep-ci
 
 on:
   push:
@@ -69,7 +69,6 @@ jobs:
 concurrency:
     group: ${{ github.workflow }}-${{ github.ref }}
     cancel-in-progress: true
-
     
 
     

@@ -1,0 +1,93 @@
+name: exactaprep-cd
+
+on:
+  workflow_run:
+    workflows: ["exactaprep-ci"]
+    types: [completed]
+    branches: [main]
+
+concurrency:
+  group: exactaprep-cd
+  cancel-in-progress: false
+
+
+jobs:
+ deploy-dev:
+   runs-on: [self-hosted, ecs-deploy]
+   environment: dev
+   permissions:
+     id-token: write
+     contents: read
+   env:
+        IMAGE_TAG:  ${{ github.event.workflow_run.head_sha }}
+   if: ${{ github.event.workflow_run.conclusion == 'success' }}
+   steps:
+     - name: Configure-aws-credentials
+       uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+       with:
+          role-to-assume: arn:aws:iam::489287385446:role/ep_gh_dev_role
+          aws-region: eu-north-1
+          unset-current-credentials: true
+    
+     - name: Retrieve current task definition
+       run: |
+        TASK_DEFINITION_ARN=$(aws ecs describe-services \
+          --cluster exactaprep-dev-cluster \
+         --services exactaprep-dev-service \
+         --query 'services[0].taskDefinition' \
+         --output text)
+
+        aws ecs describe-task-definition \
+         --task-definition "$TASK_DEFINITION_ARN" \
+         --query taskDefinition \
+         --output json > task-definition.json
+         
+     - name: Update task definition
+       id: render-task-def
+       uses: aws-actions/amazon-ecs-render-task-definition@v1
+       with:
+        task-definition: task-definition.json
+        container-name: exactaprep_dev
+        image: 489287385446.dkr.ecr.eu-north-1.amazonaws.com/exactaprep:${{ env.IMAGE_TAG }}
+
+
+     - name: Deploy to development
+       id: deploy-dev
+       uses: aws-actions/amazon-ecs-deploy-task-definition@v2
+       with:
+        task-definition: ${{ steps.render-task-def.outputs.task-definition }}
+        service: exactaprep-dev-service
+        cluster: exactaprep-dev-cluster
+        wait-for-service-stability: true
+    
+     - name: Verify deployment
+       shell: bash
+       env:
+        EXPECTED_TASK_DEFINITION: ${{ steps.deploy-dev.outputs.task-definition-arn }}
+       run: |
+        CURRENT_TASK_DEFINITION=$(aws ecs describe-services \
+          --cluster exactaprep-dev-cluster \
+          --services exactaprep-dev-service \
+          --query 'services[0].taskDefinition' \
+          --output text)
+
+        echo "Expected: $EXPECTED_TASK_DEFINITION"
+        echo "Current: $CURRENT_TASK_DEFINITION"
+
+        if [[ -z "$EXPECTED_TASK_DEFINITION" || "$CURRENT_TASK_DEFINITION" != "$EXPECTED_TASK_DEFINITION" ]]; then
+          echo "Deployment verification failed."
+          exit 1
+        fi
+
+        echo "Deployment verified successfully."
+
+     - name: Smoke test development
+       shell: bash
+       run: |
+        curl -fsS --max-time 15 --retry 3 \
+          https://dev.exactaprep.click/health \
+          | jq -e '.status == "ok"'
+
+        curl -fsS --max-time 15 \
+          https://dev.exactaprep.click/ \
+          -o /dev/null
