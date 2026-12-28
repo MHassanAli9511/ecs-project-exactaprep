@@ -1,6 +1,6 @@
 # build stage for ExactaPrep
 
-FROM dhi.io/python:3.12-debian13-dev@sha256:3d7559804d59df0cd6aa9dd35624575ee238e8d9e873e442658930663281706d AS builder
+FROM dhi.io/python:3.12-debian13-dev@sha256:5746fa9789e3cbaf49c232430646099d4121a4d8343db33a1d03ddbc6b3241cf AS builder
 
 WORKDIR /app
 
@@ -13,7 +13,7 @@ RUN /opt/venv/bin/python -m pip install --no-cache-dir -r requirements.txt
 
 # runtime stage for ExactaPrep
 
-FROM dhi.io/python:3.12-debian13-runtime@sha256:f15f781e36b500ea418b45873c1b93327b3adbea5b3e38abbe3987c9fd75ec27
+FROM dhi.io/python:3.12-debian13-runtime@sha256:fd93891d96c99db39486ecabe5e933d8d7c38e55d8264f4970eb033d3112ed11
 WORKDIR /app
 COPY --from=builder /opt/venv /opt/venv
 
