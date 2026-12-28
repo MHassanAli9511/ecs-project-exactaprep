@@ -16,6 +16,12 @@ curl -fsSL "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o awscliv
 unzip -q awscliv2.zip
 ./aws/install
 
+# Install pinned Grype version
+curl -sSfL https://get.anchore.io/grype | sh -s -- -b /usr/local/bin v0.124.0
+
+# Verify installed version
+grype version
+
 
   # Create a dedicated non-root runner user
 useradd --create-home --shell /bin/bash runner
