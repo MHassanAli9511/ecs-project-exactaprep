@@ -469,3 +469,61 @@ h3 { font-size: 1.125rem; letter-spacing: -.02em; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.personal-cover {
+  background: linear-gradient(135deg, #103b2a, var(--surface));
+  color: var(--accent);
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  font-weight: 750;
+}
+.personal-card, #personal { overflow-wrap: anywhere; }
+.personal-actions, #personal fieldset { display: flex; gap: .8rem; flex-wrap: wrap; margin-block: 1rem; }
+#personal {
+  width: min(42rem, 95vw);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: clamp(1rem, 4vw, 2rem);
+}
+#personal::backdrop { background: rgb(0 0 0 / .75); }
+#personal .text-link { background: transparent; border: 0; min-height: 44px; }
+#close-personal { float: right; }
+#personal :is(h2, h3, label, p) { display: block; margin-block: .7rem; }
+#personal :is(input:not([type=checkbox]), select, textarea) {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  background: var(--background);
+  color: var(--text);
+  border: 1px solid var(--muted);
+  border-radius: .5rem;
+  padding: .5rem;
+  font: inherit;
+}
+.personal-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-items: end;
+  gap: .5rem;
+}
+#personal fieldset { min-width: 0; border: 1px solid var(--border); }
+#personal [role=alert], #storage-error { color: #ffbcae; }
+#summary { white-space: pre-wrap; }
+
+.heart {
+  width: 44px;
+  height: 44px;
+  background: var(--background);
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.heart::before { content: "\2661"; }
+.heart[aria-pressed=true]::before { content: "\2665"; }
+.recipe-card .heart { position: absolute; top: .6rem; right: .6rem; z-index: 1; }
+#recipes [hidden] { display: none; }

@@ -91,11 +91,11 @@
     </section>
   {% endif %}
 
-  <section id="recipes" class="browse-section results" aria-labelledby="recipes-title">
+  <section id="recipes" data-collection="{{ params.get('collection', '') }}" class="browse-section results" aria-labelledby="recipes-title">
     <div class="section-heading">
-      <h2 id="recipes-title">{{ 'Search results' if params else 'All recipes' }}</h2>
+      <h2 id="recipes-title" tabindex="-1">{{ 'Search results' if params else 'All recipes' }}</h2>
       <div class="result-tools">
-        <p class="result-count">{{ recipes | length }}{% if params %} of {{ catalogue_size }}{% endif %} {{ 'recipe' if catalogue_size == 1 else 'recipes' }}</p>
+        <p class="result-count" data-size="{{ catalogue_size }}">{{ recipes | length }}{% if params %} of {{ catalogue_size }}{% endif %} {{ 'recipe' if catalogue_size == 1 else 'recipes' }}</p>
         <a class="text-link" href="#browse">Search and filter</a>
       </div>
     </div>
@@ -109,13 +109,25 @@
         <a class="text-link" href="{{ url_for('catalogue_page', _anchor='recipes') }}">Clear all filters</a>
       </div>
     {% endif %}
+    <div class="personal-actions">
+      <button class="button button-outline" id="create-recipe" hidden>Create recipe</button>
+      <span role="alert" id="storage-error"></span>
+    </div>
+    <noscript>Enable JavaScript to use My Recipes and Favourites.</noscript>
+    {% if params.collection == 'favourites' %}
+      <div class="empty-state" hidden>
+        <h3>No favourites found</h3>
+        <p>Use the heart on a recipe to save it here, or clear your search filters.</p>
+        <a class="button button-outline" href="/#recipes">Browse all recipes</a>
+      </div>
+    {% endif %}
     {% if recipes %}
-      <div class="recipe-grid">
+      <div class="recipe-grid" {% if params.collection == "favourites" %}hidden{% endif %}>
         {% for recipe in recipes %}
           {{ recipe_card(recipe, params) }}
         {% endfor %}
       </div>
-    {% else %}
+    {% elif params.collection != "favourites" %}
       <div class="empty-state">
         <h3>No recipes match</h3>
         <p>Try a different recipe name or ingredient, or broaden your filters.</p>
@@ -123,4 +135,8 @@
       </div>
     {% endif %}
   </section>
+  {% include "_personal.html" %}
+{% endblock %}
+{% block scripts %}
+  <script src="{{ url_for('static', filename='js/personal.js') }}"></script>
 {% endblock %}

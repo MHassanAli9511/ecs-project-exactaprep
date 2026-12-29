@@ -1,0 +1,105 @@
+<!doctype html>
+<title>My Recipes browser checks</title>
+<pre id="report">Running</pre>
+<iframe width="375" height="760"></iframe>
+<script>
+const frame = document.querySelector("iframe");
+const report = document.querySelector("#report");
+function check(condition, message) {
+  if (!condition) throw Error(message);
+  report.textContent += "\n" + message;
+}
+function navigate(action) {
+  return new Promise(resolve => {
+    frame.onload = () => resolve(frame.contentDocument);
+    action();
+  });
+}
+async function run() {
+  let page = await navigate(() => frame.src = "/?collection=mine");
+  const find = selector => page.querySelector(selector);
+  check(find(".empty-state") && !find(".personal-card"), "Empty collection");
+  const damaged = "exactaprep.recipe.v1.broken";
+  localStorage.setItem(damaged, "{");
+  page = await navigate(() => frame.contentWindow.location.reload());
+  check(find("#storage-error").textContent && localStorage.getItem(damaged) === "{", "Damaged record preserved");
+  localStorage.removeItem(damaged);
+  find("#create-recipe").click();
+  check(page.activeElement === find("[name=title]"), "Editor keyboard focus");
+  const fields = find("#personal-form").elements;
+  fields.title.value = "<img src=x> Test";
+  fields.description.value = "Soup";
+  fields.cuisine.value = "Italian";
+  fields.prep.value = 5;
+  fields.cook.value = 10;
+  fields.servings.value = 2;
+  fields.steps.value = "Mix\nServe";
+  const [quantity, unit, name] = page.querySelectorAll("#rows input");
+  quantity.value = 0;
+  check(!fields.title.form.checkValidity(), "Zero quantity rejected");
+  quantity.value = 1.5;
+  unit.value = "kg";
+  name.value = "Testbeans";
+  const storage = frame.contentWindow.Storage.prototype;
+  const original = storage.setItem;
+  storage.setItem = () => { throw Error("Quota"); };
+  find("#personal-form").requestSubmit();
+  check(find("#personal-error").textContent && fields.description.value === "Soup", "Failed save keeps form");
+  storage.setItem = original;
+  page = await navigate(() => find("#personal-form").requestSubmit());
+  check(find("dialog[open]") && find("#personal-title").textContent === "<img src=x> Test"
+    && !find("#personal-title img"), "Reload and safe text");
+  const scale = find("#scale");
+  scale.value = 4;
+  scale.dispatchEvent(new Event("input"));
+  check(find("#amounts").textContent === "3 kg Testbeans", "Scaling");
+  check(page.documentElement.scrollWidth <= 375 && find("dialog").scrollWidth <= find("dialog").clientWidth, "Mobile width");
+  const custom = find("#personal-details .heart");
+  const favouriteKey = "exactaprep.favourite.v1." + custom.dataset.id;
+  custom.click();
+  check(find(".personal-card .heart").getAttribute("aria-pressed") === "true", "Custom detail and card agree");
+  find("#edit-personal").click();
+  find("[name=title]").value = "Updated";
+  page = await navigate(() => find("#personal-form").requestSubmit());
+  check(find("#personal-title").textContent === "Updated", "Edit persisted");
+  frame.width = 1280;
+  page = await navigate(() => frame.src = "/");
+  check(page.querySelectorAll("#recipes article").length === 55, "Combined catalogue");
+  check(page.documentElement.scrollWidth <= 1280, "Desktop width");
+  page = await navigate(() => frame.src = "/?q=testbeans&cuisine=Italian");
+  check(find(".personal-card") && find(".empty-state").hidden, "Ingredient and cuisine search");
+  page = await navigate(() => frame.src = "/?cuisine=British");
+  check(!find(".personal-card"), "Cuisine exclusion");
+  page = await navigate(() => frame.src = "/recipes/chicken-shawarma-rice-bowls");
+  check(find(".recipe-header") && !find("#edit-personal, #delete-personal"), "Original read only");
+  find(".heart").click();
+  page = await navigate(() => frame.src = "/?collection=favourites");
+  check(page.querySelectorAll("#recipes article").length === 2 && find(".personal-card") &&
+    find("[data-recipe-slug]"), "Mixed favourites survive editing and navigation");
+  page = await navigate(() => frame.contentWindow.location.reload());
+  check(page.querySelectorAll(".heart[aria-pressed=true]").length === 2, "Favourites persist after reload");
+  page = await navigate(() => frame.src = "/?collection=favourites&q=testbeans&cuisine=Italian");
+  check(find(".personal-card") && !find("[data-recipe-slug]"), "Filtered favourites");
+  page = await navigate(() => frame.src = "/?collection=favourites");
+  page = await navigate(() => find("[data-recipe-slug] h3 a").click());
+  check(find(".recipe-header .heart").getAttribute("aria-pressed") === "true", "Original detail reflects favourite");
+  page = await navigate(() => find(".back-link").click());
+  check(find("#recipes-title").textContent === "Favourites", "Back to favourites");
+  find("[data-recipe-slug] .heart").click();
+  check(!find("[data-recipe-slug]"), "Unfavourite original from card");
+  find(".personal-card .heart").click();
+  check(!find(".empty-state").hidden && !find(".personal-card"), "Empty favourites");
+  page = await navigate(() => frame.src = "/?collection=mine");
+  find(".personal-card .heart").click();
+  find(".personal-card a").click();
+  await new Promise(resolve => setTimeout(resolve, 100));
+  frame.contentWindow.confirm = () => true;
+  page = await navigate(() => find("#delete-personal").click());
+  check(!find(".personal-card"), "Delete persisted");
+  check(localStorage.getItem(favouriteKey) === null, "Deletion clears favourite key");
+  page = await navigate(() => frame.src = "/?collection=favourites");
+  check(!find("#recipes article") && !find(".empty-state").hidden, "No stale favourites");
+  report.textContent += "\nPASS";
+}
+run().catch(error => report.textContent += "\nFAIL " + error.stack);
+</script>

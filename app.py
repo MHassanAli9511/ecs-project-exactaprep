@@ -9,6 +9,8 @@ from portions import (
 
 APP_ROOT = Path(__file__).resolve().parent
 COLLECTIONS = {
+    "favourites": "Favourites",
+    "mine": "My Recipes",
     "breakfast": "Breakfasts",
     "main-course": "Main courses",
     "dessert": "Desserts",
@@ -63,7 +65,10 @@ def create_app() -> Flask:
         params = catalogue_params()
         return render_template(
             "catalogue.html",
-            recipes=filter_recipes(recipes, **params),
+            recipes=filter_recipes(recipes, **{
+                key: value for key, value in params.items()
+                if key != "collection" or value != "favourites"
+            }),
             catalogue_size=len(recipes),
             params=params,
             cuisines=CUISINES,
