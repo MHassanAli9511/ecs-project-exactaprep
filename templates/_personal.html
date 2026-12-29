@@ -1,0 +1,60 @@
+<template id="personal-card">
+  <article class="recipe-card personal-card">
+    <div class="personal-cover">ExactaPrep / My recipe</div>
+    <div class="recipe-card-body">
+      <p class="card-cuisine"></p>
+      <h3><a></a></h3>
+      <ul class="card-facts"><li></li><li></li><li></li></ul>
+    </div>
+  </article>
+</template>
+
+<dialog id="personal" aria-labelledby="personal-title">
+  <button class="text-link" id="close-personal">Close</button>
+  <p class="card-cuisine">My recipe</p>
+  <h2 id="personal-title"></h2>
+  <p role="alert" id="personal-error"></p>
+  <section id="personal-details">
+    <p id="facts"></p>
+    <p id="summary"></p>
+    <h3>Ingredients</h3>
+    <label>Servings <input id="scale" type="number" min="1" max="50" required></label>
+    <ul id="amounts"></ul>
+    <h3>Instructions</h3>
+    <ol id="method"></ol>
+    <div class="personal-actions">
+      <button class="button button-primary" id="edit-personal">Edit recipe</button>
+      <button class="button button-outline" id="delete-personal">Delete recipe</button>
+    </div>
+  </section>
+  <form id="personal-form">
+    <label>Recipe name<input name="title" required maxlength="120"></label>
+    <label>Description<textarea name="description" required maxlength="1500"></textarea></label>
+    <div class="personal-fields">
+      <label>Cuisine<select name="cuisine">{% for cuisine in cuisines %}<option>{{ cuisine }}</option>{% endfor %}</select></label>
+      <label>Difficulty<select name="difficulty"><option>Easy</option><option>Medium</option><option>Hard</option></select></label>
+      <label>Prep minutes<input name="prep" type="number" required min="0" max="1440"></label>
+      <label>Cooking minutes<input name="cook" type="number" required min="0" max="1440"></label>
+      <label>Servings<input name="servings" type="number" required min="1" max="50"></label>
+    </div>
+    <fieldset>
+      <legend>Collections (optional)</legend>
+      {% for tag, label in collections.items() if tag not in ('mine', 'favourites') %}
+        <label><input type="checkbox" name="tags" value="{{ tag }}"> {{ label }}</label>
+      {% endfor %}
+    </fieldset>
+    <h3>Ingredients</h3>
+    <div id="rows"></div>
+    <button type="button" class="button button-outline" id="add-row">Add ingredient</button>
+    <label>Cooking instructions (one step per line)<textarea name="steps" required maxlength="8000" rows="5"></textarea></label>
+    <button class="button button-primary">Save recipe</button>
+  </form>
+</dialog>
+<template id="ingredient-row">
+  <div class="personal-fields">
+    <label>Quantity<input type="number" min="0.001" max="1000000" step="0.001" required></label>
+    <label>Unit (optional)<input maxlength="25"></label>
+    <label>Ingredient<input required maxlength="120"></label>
+    <button class="text-link" type="button">Remove</button>
+  </div>
+</template>

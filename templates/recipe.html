@@ -6,6 +6,8 @@
 
 {% block content %}
   <a class="back-link" href="{{ catalogue_url }}"><span aria-hidden="true">←</span> Back to recipes</a>
+  <a class="back-link" href="{{ url_for('catalogue_page', collection='mine', _anchor='recipes') }}">My Recipes</a>
+  <a class="back-link" href="{{ url_for('catalogue_page', collection='favourites', _anchor='recipes') }}">Favourites</a>
 
   <header class="recipe-header">
     <div class="recipe-cover">
@@ -14,6 +16,7 @@
     </div>
     <div class="recipe-intro">
       <p class="recipe-kicker">{{ recipe.cuisine }}{% if 'meal-prep' in recipe.collection_tags %} <span aria-hidden="true">·</span> Meal prep{% endif %}</p>
+      <span data-original="{{ recipe.slug }}"></span>
       <h1>{{ recipe.title }}</h1>
       <p class="recipe-description">{{ recipe.description }}</p>
     </div>

@@ -4,6 +4,16 @@
 
 ExactaPrep is a digital cookbook and meal prep companion with 54 halal-friendly recipes across nine cuisines. Search by title or ingredient, filter by cuisine or collection, and scale a recipe for 1–50 servings. Each recipe includes a photo, an ingredient checklist, cooking instructions and its available Meal Prep Guide notes.
 
+## My Recipes
+
+Open **My Recipes** and choose **Create recipe**. Use a positive decimal quantity for each ingredient, leave the unit blank for counts and write one instruction per line. Choose any relevant collections. Quick meals take up to 30 minutes in total. Save to open the recipe, adjust servings from 1 to 50, edit it or confirm deletion. Custom cards have a green **My recipe** cover and appear alongside the 54 read-only originals. Search matches names and ingredients. Scaling uses the saved quantities and rounds to three decimal places for display.
+
+Custom recipes require JavaScript and localStorage. Each recipe belongs to the current site address (including port) and browser profile. Anyone sharing that profile can see it. Links require the same local data. Clearing site data or closing a private session can erase recipes. There is no backup or device sync. If a save fails, keep the form open while checking available space and site permissions.
+
+## Favourites
+
+Select the heart on any original or custom recipe card or detail view. A filled heart marks a favourite. Select it again to remove it. Open **Favourites** to search your saved recipes or narrow them by cuisine. Keyboard users can Tab to the heart and press Space or Enter. Favourites use the same browser storage as My Recipes. Editing a custom recipe keeps its favourite status and deleting it removes its heart entry.
+
 ## Stack and architecture
 
 Python 3.12 and Flask load the bundled JSON catalogue and validate its recipe and image data when the app starts. Jinja renders the catalogue and recipe pages. CSS handles the responsive layout, and plain JavaScript manages custom servings and the ingredient checklist interface. Gunicorn runs the same Flask application factory in production. pytest verifies the application, catalogue data and API.
@@ -42,6 +52,10 @@ To review the browser flows independently:
 3. Copy and paste the ingredient list, then reset the portions. The list should contain all current quantities and notes. Reset should restore the default quantities while keeping the checkbox selected.
 4. Use the keyboard to open and tab through the dialog, then press Escape to dismiss it. Submit `2.5` to check validation. After loading the page, select **Offline** in the browser Network panel and apply a valid count. The displayed quantities should survive the failure and reset should still work.
 5. Use a narrow browser viewport to check the recipe, dialog and catalogue. Visit `/recipes/unknown-recipe` for the branded 404.
+
+### Custom recipe browser tests
+
+From the project root with the virtual environment active, run `python tests/browser_check.py` and open `http://127.0.0.1:5147/check` in a fresh private browser window. The page expects an empty test collection and reports PASS after creating, scaling, editing, searching for and deleting a test recipe. It also checks validation, storage errors, literal HTML text, focus, layout widths, mixed favourites, reloads and deletion cleanup. Stop the test server with Ctrl+C. Run `python -m pytest -q` for the Flask regression suite.
 
 ## API and health
 
