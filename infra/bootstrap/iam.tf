@@ -575,3 +575,141 @@ resource "aws_iam_role_policy" "ep_tf_rp" {
 }
 
 
+# IAM role for for TF-plan pipeline
+resource "aws_iam_role" "ep_tf_plan_role" {
+  name               = "ep_tf_plan_role"
+  assume_role_policy = aws_iam_role.ep_tfgh_role.assume_role_policy
+}
+
+
+resource "aws_iam_role_policy" "ep_tf_plan_rp" {
+  name = "ep_tf_plan_policy"
+  role = aws_iam_role.ep_tf_plan_role.name
+
+  policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [
+      {
+        Sid      = "ListStateBucket"
+        Effect   = "Allow"
+        Action   = ["s3:ListBucket"]
+        Resource = "arn:aws:s3:::exactaprep-ecs-bucket"
+      },
+      {
+        Sid    = "ReadTerraformState"
+        Effect = "Allow"
+        Action = ["s3:GetObject"]
+        Resource = [
+          "arn:aws:s3:::exactaprep-ecs-bucket/dev/terraform.tfstate",
+          "arn:aws:s3:::exactaprep-ecs-bucket/prod/terraform.tfstate"
+        ]
+      },
+      {
+        Sid    = "ManageStateLocks"
+        Effect = "Allow"
+        Action = [
+          "s3:GetObject",
+          "s3:PutObject",
+          "s3:DeleteObject"
+        ]
+        Resource = [
+          "arn:aws:s3:::exactaprep-ecs-bucket/dev/terraform.tfstate.tflock",
+          "arn:aws:s3:::exactaprep-ecs-bucket/prod/terraform.tfstate.tflock"
+        ]
+      },
+      {
+        Sid    = "ReadRegionalInfrastructure"
+        Effect = "Allow"
+        Action = [
+          "ec2:Describe*",
+          "elasticloadbalancing:Describe*",
+          "ecs:Describe*",
+          "ecs:List*"
+        ]
+        Resource = "*"
+        Condition = {
+          StringEquals = {
+            "aws:RequestedRegion" = "eu-north-1"
+          }
+        }
+      },
+      {
+        Sid    = "ReadECSExecutionRoles"
+        Effect = "Allow"
+        Action = [
+          "iam:GetRole",
+          "iam:ListRoleTags",
+          "iam:ListRolePolicies",
+          "iam:ListAttachedRolePolicies",
+          "iam:ListInstanceProfilesForRole"
+        ]
+        Resource = [
+          "arn:aws:iam::489287385446:role/ecs-dev-task-execution-role",
+          "arn:aws:iam::489287385446:role/ecs-prod-task-execution-role"
+        ]
+        }, {
+        Sid      = "DiscoverCloudWatchLogGroups"
+        Effect   = "Allow"
+        Action   = ["logs:DescribeLogGroups"]
+        Resource = "*"
+        Condition = {
+          StringEquals = {
+            "aws:RequestedRegion" = "eu-north-1"
+          }
+        }
+      },
+      {
+        Sid    = "ReadCloudWatchLogGroupTags"
+        Effect = "Allow"
+        Action = [
+          "logs:ListTagsForResource",
+          "logs:ListTagsLogGroup"
+        ]
+        Resource = [
+          "arn:aws:logs:eu-north-1:489287385446:log-group:exactaprep-dev-logs",
+          "arn:aws:logs:eu-north-1:489287385446:log-group:exactaprep-dev-logs:*",
+          "arn:aws:logs:eu-north-1:489287385446:log-group:exactaprep-prod-logs",
+          "arn:aws:logs:eu-north-1:489287385446:log-group:exactaprep-prod-logs:*"
+        ]
+        }, {
+        Sid    = "DiscoverHostedZones"
+        Effect = "Allow"
+        Action = [
+          "route53:ListHostedZones",
+          "route53:ListHostedZonesByName"
+        ]
+        Resource = "*"
+      },
+      {
+        Sid    = "ReadExactaPrepHostedZone"
+        Effect = "Allow"
+        Action = [
+          "route53:GetHostedZone",
+          "route53:ListResourceRecordSets",
+          "route53:ListTagsForResource"
+        ]
+        Resource = "arn:aws:route53:::hostedzone/Z07714441DAQLYY5LCW3G"
+        }, {
+        Sid      = "ListACMCertificates"
+        Effect   = "Allow"
+        Action   = ["acm:ListCertificates"]
+        Resource = "*"
+        Condition = {
+          StringEquals = {
+            "aws:RequestedRegion" = "eu-north-1"
+          }
+        }
+      },
+      {
+        Sid    = "ReadACMCertificates"
+        Effect = "Allow"
+        Action = [
+          "acm:DescribeCertificate",
+          "acm:ListTagsForCertificate",
+          "acm:GetCertificate"
+        ]
+        Resource = "arn:aws:acm:eu-north-1:489287385446:certificate/*"
+      },
+    ]
+  })
+}

@@ -1,0 +1,120 @@
+name: exactaprep-terraform-plan
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'infra/**'
+      - '.github/workflows/terraform-plan.yml'
+
+  workflow_dispatch:
+    inputs:
+      target_environment:
+        description: "Select environment to plan"
+        required: true
+        type: choice
+        options:
+          - dev
+          - prod
+
+
+permissions:
+  contents: read
+
+jobs:
+  terraform-checks:
+    name: Terraform plan
+    runs-on: ubuntu-latest
+    
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: [dev, prod]
+
+    defaults:
+      run:
+        working-directory: infra/${{ matrix.environment }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.16.5
+
+      - name: Terraform format check
+        run: terraform fmt -check -recursive
+        working-directory: infra
+
+      - name: Terraform init
+        run: terraform init -backend=false -input=false
+
+      - name: Terraform validate
+        run: terraform validate
+
+      - name: Set up TFLint
+        uses: terraform-linters/setup-tflint@v6
+
+      - name: Initialise TFLint
+        run: tflint --init
+
+      - name: Run TFLint
+        run: tflint
+
+      - name: Scan Terraform security
+        uses: bridgecrewio/checkov-action@99bb2caf247dfd9f03cf984373bc6043d4e32ebf # v12.1347.0
+        with:
+          directory: infra/${{ matrix.environment }}
+          framework: terraform
+          output_format: cli
+          quiet: true
+          soft_fail: false
+
+
+  terraform-plan:
+    needs: terraform-checks
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      id-token: write
+
+    concurrency:
+      group: terraform-${{ inputs.target_environment }}
+      cancel-in-progress: false
+
+    defaults:
+      run:
+        working-directory: infra/${{ inputs.target_environment }}
+
+    env:
+      TF_VAR_region: eu-north-1
+      TF_VAR_domain_name: ${{ inputs.target_environment == 'dev' && 'dev.exactaprep.click' || 'tm.exactaprep.click' }}
+      TF_VAR_hosted_zone_name: exactaprep.click
+      TF_VAR_exactaprep_image: ${{ secrets.EXACTAPREP_IMAGE }}
+      TF_VAR_allowed_ip: ${{ secrets.ALLOWED_IP }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.16.5
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e
+        with:
+          role-to-assume: arn:aws:iam::489287385446:role/ep_tf_plan_role
+          aws-region: eu-north-1
+          unset-current-credentials: true
+
+      - name: Terraform Init
+        run: terraform init -input=false
+
+      - name: Terraform Plan
+        run: terraform plan -input=false
