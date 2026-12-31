@@ -30,7 +30,7 @@ jobs:
          TF_VAR_domain_name: ${{ inputs.target_environment == 'dev' && 'dev.exactaprep.click' || 'tm.exactaprep.click' }}
          TF_VAR_hosted_zone_name: exactaprep.click 
          TF_VAR_exactaprep_image: ${{ vars.EXACTAPREP_IMAGE }}
-         TF_VAR_allowed_ips: ${{ vars.ALLOWED_IPS }}
+         TF_VAR_allowed_ip: ${{ vars.ALLOWED_IP }}
 
     steps:
       - name: Checkout repository
