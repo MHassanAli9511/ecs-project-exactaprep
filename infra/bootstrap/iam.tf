@@ -190,8 +190,8 @@ resource "aws_iam_role_policy" "ep_gh_prod_role_policy" {
 ## IAM roles for Infrastructure Lifecycle Management - GitHub Actions
 
 # IAM role for GitHub Actions to provision AWS resources
-resource "aws_iam_role" "ep_tf_role" {
-  name = "ep_tf_role"
+resource "aws_iam_role" "ep_tfgh_role" {
+  name = "ep_tfgh_role"
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
@@ -213,9 +213,9 @@ resource "aws_iam_role" "ep_tf_role" {
 }
 
 # IAM policy for GitHub Actions to push to ECR
-resource "aws_iam_role_policy" "ep_tf_role_policy" {
-  name = "ep_tf_role_policy"
-  role = aws_iam_role.ep_tf_role.id
+resource "aws_iam_role_policy" "ep_tf_rp" {
+  name = "ep_tfgh_role_policy"
+  role = aws_iam_role.ep_tfgh_role.id
 
   policy = jsonencode({
     Version = "2012-10-17"
@@ -509,6 +509,16 @@ resource "aws_iam_role_policy" "ep_tf_role_policy" {
         ]
       },
       {
+        Sid    = "ReadACMCertificates"
+        Effect = "Allow"
+        Action = [
+          "acm:DescribeCertificate",
+          "acm:ListTagsForCertificate",
+          "acm:GetCertificate"
+        ]
+        Resource = "arn:aws:acm:eu-north-1:489287385446:certificate/*"
+      },
+      {
         Sid    = "DiscoverHostedZones"
         Effect = "Allow"
         Action = [
@@ -559,17 +569,9 @@ resource "aws_iam_role_policy" "ep_tf_role_policy" {
             "aws:RequestedRegion" = "eu-north-1"
           }
         }
-      },
-      {
-        Sid    = "ReadACMCertificates"
-        Effect = "Allow"
-        Action = [
-          "acm:DescribeCertificate",
-          "acm:ListTagsForCertificate"
-        ]
-        Resource = "arn:aws:acm:eu-north-1:489287385446:certificate/*"
-      },
+      }
     ]
   })
 }
+
 
