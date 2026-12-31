@@ -1,0 +1,65 @@
+name: exactaprep-terraform-destroy
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_environment:
+        description: "Select environment to destroy"
+        required: true
+        type: choice
+        options:
+          - dev
+          - prod
+      confirm_destroy: 
+          description: "Confirm destruction"
+          required: true
+          type: boolean
+          default: false
+
+concurrency:
+  group: terraform-${{ inputs.target_environment }}
+  cancel-in-progress: false
+
+jobs:
+  terraform-destroy:
+    if: github.ref == 'refs/heads/main' && inputs.confirm_destroy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: infra/${{ inputs.target_environment }}
+    env:
+         TF_VAR_region: eu-north-1
+         TF_VAR_domain_name: ${{ inputs.target_environment == 'dev' && 'dev.exactaprep.click' || 'tm.exactaprep.click' }}
+         TF_VAR_hosted_zone_name: exactaprep.click 
+         TF_VAR_exactaprep_image: ${{ secrets.EXACTAPREP_IMAGE }}
+         TF_VAR_allowed_ip: ${{ secrets.ALLOWED_IP }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        
+      - name: Set up Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.16.5
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: arn:aws:iam::489287385446:role/ep_tfgh_role
+          aws-region: eu-north-1
+          unset-current-credentials: true
+
+      - name: Terraform Init
+        run: terraform init -input=false
+      - name: Terraform Validate
+        run: terraform validate
+
+      - name: Terraform Plan
+        run: terraform plan -destroy -input=false -out=destroy.tfplan
+
+      - name: Terraform Destroy
+        run: terraform destroy -input=false destroy.tfplan
