@@ -35,7 +35,7 @@ resource "aws_ecs_service" "service" {
     container_name   = "exactaprep_${var.env}"
     container_port   = 8000
   }
-  
+
 }
 
 
@@ -45,8 +45,8 @@ resource "aws_ecs_task_definition" "task_def" {
   family                   = "exactaprep-${var.env}"
   requires_compatibilities = ["FARGATE"]
   network_mode             = "awsvpc"
-  cpu                      = var.cpu        
-  memory                   = var.memory         
+  cpu                      = var.cpu
+  memory                   = var.memory
   execution_role_arn       = var.execution_role_arn
   container_definitions    = <<TASK_DEFINITION
 [ 

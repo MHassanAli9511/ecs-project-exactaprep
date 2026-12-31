@@ -33,7 +33,7 @@ variable "region" {
   type        = string
 }
 
-variable "cpu" {    
+variable "cpu" {
   description = "The CPU units for the ECS task"
   type        = number
 }

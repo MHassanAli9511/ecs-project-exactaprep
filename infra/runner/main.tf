@@ -130,7 +130,7 @@ resource "aws_instance" "exactaprep-github-runner" {
     delete_on_termination = true
   }
 
-  user_data =  file("runner-user-data.sh")
+  user_data = file("runner-user-data.sh")
 }
 
 # IAM role for the GitHub runner EC2 instance
@@ -165,8 +165,8 @@ data "aws_secretsmanager_secret" "github_pat" {
 }
 
 resource "aws_iam_role_policy" "runner_secrets" {
-  name = "runner_secrets_policy"
-  role = aws_iam_role.ep_github_runner_role.id
+  name  = "runner_secrets_policy"
+  role  = aws_iam_role.ep_github_runner_role.id
   count = var.enable_runner_bootstrap ? 1 : 0
 
   policy = jsonencode({

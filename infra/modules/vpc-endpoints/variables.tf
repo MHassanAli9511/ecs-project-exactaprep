@@ -11,7 +11,7 @@ variable "vpc_id" {
 variable "region" {
   description = "AWS region for the VPC endpoints"
   type        = string
-}  
+}
 
 variable "subnet_ids" {
   description = "Subnet IDs for the VPC endpoints"
