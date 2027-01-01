@@ -5,6 +5,7 @@ resource "aws_ecs_cluster" "ecs_cluster" {
   tags = {
     Name = "exactaprep-${var.env}-cluster"
   }
+  # checkov:skip=CKV_AWS_65:Standard ECS metrics and CloudWatch application logs are sufficient for this temporary project.
 }
 
 # ECS Service for ExactaPrep
@@ -54,6 +55,14 @@ resource "aws_ecs_task_definition" "task_def" {
     "name":"exactaprep_${var.env}",
     "image": "${var.exactaprep_image}",
     "essential": true,
+    "readonlyRootFilesystem": true,
+    "mountPoints": [
+  {
+    "sourceVolume": "tmp",
+    "containerPath": "/tmp",
+    "readOnly": false
+  }
+],
     "logConfiguration": {
   "logDriver": "awslogs",
   "options": {
@@ -72,6 +81,10 @@ resource "aws_ecs_task_definition" "task_def" {
 ]
 TASK_DEFINITION
 
+  volume {
+    name = "tmp"
+  }
+
   runtime_platform {
     operating_system_family = "LINUX"
     cpu_architecture        = "X86_64"
@@ -86,5 +99,7 @@ resource "aws_cloudwatch_log_group" "ecs_task_lg" {
   tags = {
     Name = "exactaprep-${var.env}-logs"
   }
+  # checkov:skip=CKV_AWS_158:CloudWatch default encryption is sufficient for this temporary portfolio project.
+  # checkov:skip=CKV_AWS_338:Shorter log retention is intentional for temporary infrastructure.
 }
 

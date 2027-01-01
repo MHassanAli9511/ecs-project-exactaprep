@@ -569,7 +569,36 @@ resource "aws_iam_role_policy" "ep_tf_rp" {
             "aws:RequestedRegion" = "eu-north-1"
           }
         }
-      }
+      },
+      {
+        Sid    = "ManageExactaPrepWAF"
+        Effect = "Allow"
+        Action = [
+          "wafv2:CreateWebACL",
+          "wafv2:UpdateWebACL",
+          "wafv2:DeleteWebACL",
+          "wafv2:GetWebACL",
+          "wafv2:AssociateWebACL",
+          "wafv2:GetWebACLForResource",
+          "wafv2:ListTagsForResource",
+          "wafv2:TagResource",
+          "wafv2:UntagResource"
+        ]
+        Resource = "arn:aws:wafv2:eu-north-1:489287385446:regional/webacl/exactaprep-*-waf/*"
+        }, {
+        Sid    = "ManageExactaPrepWAFAssociations"
+        Effect = "Allow"
+        Action = [
+          "wafv2:AssociateWebACL",
+          "wafv2:DisassociateWebACL",
+          "wafv2:GetWebACLForResource",
+          "elasticloadbalancing:SetWebACL",
+          "elasticloadbalancing:CreateWebACLAssociation",
+          "elasticloadbalancing:DeleteWebACLAssociation",
+          "elasticloadbalancing:GetLoadBalancerWebACL"
+        ]
+        Resource = "arn:aws:elasticloadbalancing:eu-north-1:489287385446:loadbalancer/app/exactaprep-*-alb/*"
+      },
     ]
   })
 }
@@ -710,6 +739,25 @@ resource "aws_iam_role_policy" "ep_tf_plan_rp" {
         ]
         Resource = "arn:aws:acm:eu-north-1:489287385446:certificate/*"
       },
+      {
+        Sid    = "ReadExactaPrepWAF"
+        Effect = "Allow"
+        Action = [
+          "wafv2:GetWebACL",
+          "wafv2:GetWebACLForResource",
+          "wafv2:ListTagsForResource"
+        ]
+        Resource = "arn:aws:wafv2:eu-north-1:489287385446:regional/webacl/exactaprep-*-waf/*"
+      },
+      {
+        Sid    = "ReadExactaPrepWAFAssociations"
+        Effect = "Allow"
+        Action = [
+          "wafv2:GetWebACLForResource",
+          "elasticloadbalancing:GetLoadBalancerWebACL"
+        ]
+        Resource = "arn:aws:elasticloadbalancing:eu-north-1:489287385446:loadbalancer/app/exactaprep-*-alb/*"
+      }
     ]
   })
 }

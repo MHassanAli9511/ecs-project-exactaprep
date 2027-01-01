@@ -6,11 +6,14 @@ resource "aws_alb" "alb" {
   subnets                    = var.subnets
   drop_invalid_header_fields = true
 
+  # checkov:skip=CKV_AWS_150:Temporary portfolio infrastructure designed to be destroyed upon project completion.
   enable_deletion_protection = false
 
   tags = {
     Name = "exactaprep-${var.env}-alb"
   }
+  # checkov:skip=CKV_AWS_150:Temporary portfolio infrastructure designed to be destroyed upon project completion.
+
 }
 
 # Target Group for ALB

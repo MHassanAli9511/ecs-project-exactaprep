@@ -27,6 +27,7 @@ ENV PATH="/opt/venv/bin:$PATH"
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV FLASK_DEBUG=0
 
+VOLUME ["/tmp"]
 EXPOSE 8000
 
 ENTRYPOINT ["/opt/venv/bin/python"]
