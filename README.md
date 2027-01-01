@@ -10,7 +10,8 @@ When I released **My Recipes and Favourites**, ECS showed revision 9 in dev and 
 
 ExactaPrep is a digital cookbook with 54 halal-friendly recipes across nine cuisines. Say you’re meal prepping for six and the recipe serves four. Change the servings and the app works out how much of each ingredient you need.
 
-🎥 [Watch ExactaPrep in action (44 seconds)](docs/screenshots/website_works.mp4)
+https://github.com/user-attachments/assets/a86d35b4-e87e-4e9d-b577-f3797c71ad96
+
 
 I captured this on `https://tm.exactaprep.click` during my first AWS deployment. 
 
@@ -512,8 +513,13 @@ Start by creating the state bucket and IAM roles, then push a seed image to ECR.
 
 ## What I’d change next
 
-- Run the application tests on pull requests using GitHub-hosted runners. At the moment I only get that automated feedback after merging into `main`.
-- Run a controlled rollback test in dev and check that the ARN comparison stops promotion to prod.
+Given more time, there are a few things I’d like to improve.
+
+- **Modularise my workflows.** There’s quite a bit of repetition in my CI/CD pipelines, particularly when deploying to dev and prod. I’d look into creating reusable workflows and composite actions to make them easier to maintain.
+
+- **Improve monitoring and logging.** During my security review, I deferred implementing VPC Flow Logs due to time constraints. I’d revisit this alongside ALB access logs and WAF logging to give me more visibility when troubleshooting.
+
+- **Improve the functionality of ExactaPrep.** I’d like to spend more time developing the application itself, expanding its existing features and making it more useful as a meal prep companion.
 
 ---
 
