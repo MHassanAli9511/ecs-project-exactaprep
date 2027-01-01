@@ -86,7 +86,9 @@ I let ECS register the task IPs with the target group. I checked that both were 
 
 I deployed both environments in Stockholm (`eu-north-1`). This diagram shows the current [prod configuration](infra/prod/main.tf), including the [WAF changes](#what-i-changed-after-the-security-review) I added after the deployment screenshots.
 
-![Production in eu-north-1 with a public ALB, two private Fargate tasks, ACM, WAF and private endpoints for ECR, S3 and CloudWatch Logs](docs/diagrams/production.svg)
+![Animated ExactaPrep production architecture showing Route 53, the public ALB, two private Fargate tasks, image pulls from ECR and S3, CloudWatch Logs and GitHub Actions deployments](docs/diagrams/ExactaPrep-architecture.gif)
+
+[View the static diagram](docs/diagrams/production.svg)
 
 Route 53 points the domain at the Application Load Balancer (ALB). An HTTP request gets a `301` redirect to HTTPS. The ALB terminates TLS on port 443 using an ACM certificate and forwards the request over HTTP to a healthy task on port 8000.
 
