@@ -1,9 +1,10 @@
 resource "aws_alb" "alb" {
-  name               = "exactaprep-${var.env}-alb"
-  internal           = false
-  load_balancer_type = "application"
-  security_groups    = var.security_groups
-  subnets            = var.subnets
+  name                       = "exactaprep-${var.env}-alb"
+  internal                   = false
+  load_balancer_type         = "application"
+  security_groups            = var.security_groups
+  subnets                    = var.subnets
+  drop_invalid_header_fields = true
 
   enable_deletion_protection = false
 
