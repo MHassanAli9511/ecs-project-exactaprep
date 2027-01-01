@@ -12,8 +12,7 @@ resource "aws_alb" "alb" {
   tags = {
     Name = "exactaprep-${var.env}-alb"
   }
-  # checkov:skip=CKV_AWS_150:Temporary portfolio infrastructure designed to be destroyed upon project completion.
-
+  # checkov:skip=CKV_AWS_91:ALB access logging deferred due to temporary project scope and additional complexity.
 }
 
 # Target Group for ALB
