@@ -10,9 +10,9 @@ When I released **My Recipes and Favourites**, ECS showed revision 9 in dev and 
 
 ExactaPrep is a digital cookbook with 54 halal-friendly recipes across nine cuisines. Say you’re meal prepping for six and the recipe serves four. Change the servings and the app works out how much of each ingredient you need.
 
-![ExactaPrep running on AWS with https://tm.exactaprep.click visible in the browser](docs/screenshots/exactaprep-https.png)
+🎥 [Watch ExactaPrep in action (44 seconds)](docs/screenshots/website_works.mp4)
 
-I captured this on `https://tm.exactaprep.click` during my first AWS deployment. I take the infrastructure down between tests to avoid ongoing charges, so the domain may be offline.
+I captured this on `https://tm.exactaprep.click` during my first AWS deployment. 
 
 ### How I tested a feature release
 
