@@ -108,7 +108,9 @@ I chose Fargate so I could run the app without managing EC2 hosts for it. With `
 <details>
 <summary>Dev diagram and the checks I ran after deploying prod</summary>
 
-![Dev VPC with two public subnets and one task without a public IP](docs/diagrams/development.svg)
+![Animated dev architecture showing the runner testing the ALB via its NAT gateway and both ALB nodes routing to one Fargate task in either public subnet](docs/diagrams/ExactaPrep-dev-architecture.gif)
+
+[View the static dev diagram](docs/diagrams/development.svg)
 
 In prod I checked both targets were healthy and looked at the networking tab in ECS. I had one task in each Availability Zone and neither had a public IP. The ALB checks `/health` every 30 seconds with a five-second timeout. I set both thresholds to two and the expected response to HTTP 200.
 
