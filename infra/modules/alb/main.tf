@@ -7,6 +7,7 @@ resource "aws_alb" "alb" {
   drop_invalid_header_fields = true
 
   # checkov:skip=CKV_AWS_150:Temporary portfolio infrastructure designed to be destroyed upon project completion.
+  # checkov:skip=CKV2_AWS_76:ALB is associated with WAF containing AWSManagedRulesKnownBadInputsRuleSet for Log4j protection.
   enable_deletion_protection = false
 
   tags = {
