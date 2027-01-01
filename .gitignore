@@ -35,6 +35,7 @@ crash.*.log
 
 # Terraform plan files
 *.tfplan
+tfplan
 
 # Potentially sensitive variable files
 *.tfvars
